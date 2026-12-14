@@ -1,1337 +1,339 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policy — Block Trap: Drain Puzzle</title>
-  <style>
-    * {
-      box-sizing: border-box;
-    }
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
-      max-width: 760px;
-      margin: 0 auto;
-      padding: 0 20px 60px;
-      line-height: 1.65;
-      color: #111;
-      background: #fff;
-    }
-    nav.lang-nav {
-      position: sticky;
-      top: 0;
-      background: rgba(255, 255, 255, 0.96);
-      backdrop-filter: saturate(180%) blur(14px);
-      -webkit-backdrop-filter: saturate(180%) blur(14px);
-      border-bottom: 1px solid #e5e5e5;
-      padding: 14px 0;
-      margin: 0 -20px 24px;
-      padding-left: 20px;
-      padding-right: 20px;
-      z-index: 100;
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px 14px;
-      font-size: 14px;
-    }
-    nav.lang-nav a {
-      color: #0a66c2;
-      text-decoration: none;
-      padding: 4px 10px;
-      border-radius: 6px;
-      transition: background 0.15s;
-    }
-    nav.lang-nav a:hover {
-      background: #f0f4f8;
-    }
-    nav.lang-nav span.sep {
-      color: #ccc;
-    }
-    section {
-      scroll-margin-top: 70px;
-      padding-top: 16px;
-      padding-bottom: 32px;
-      border-bottom: 1px solid #ececec;
-    }
-    section:last-of-type {
-      border-bottom: none;
-    }
-    h1 {
-      font-size: 28px;
-      margin: 16px 0 8px;
-    }
-    h2 {
-      margin-top: 28px;
-      font-size: 19px;
-    }
-    p, li {
-      color: #333;
-    }
-    ul {
-      padding-left: 20px;
-    }
-    .date {
-      color: #666;
-      font-size: 14px;
-      margin-bottom: 20px;
-    }
-    a {
-      color: #0a66c2;
-    }
-    .top-link {
-      display: inline-block;
-      margin-top: 16px;
-      font-size: 13px;
-      color: #888;
-      text-decoration: none;
-    }
-    .top-link:hover {
-      color: #0a66c2;
-    }
-    @media (prefers-color-scheme: dark) {
-      body { background: #111; color: #eaeaea; }
-      nav.lang-nav { background: rgba(20, 20, 20, 0.92); border-bottom-color: #2a2a2a; }
-      nav.lang-nav a { color: #6ab4f5; }
-      nav.lang-nav a:hover { background: #1f2937; }
-      nav.lang-nav span.sep { color: #444; }
-      section { border-bottom-color: #2a2a2a; }
-      p, li { color: #cfcfcf; }
-      .date { color: #888; }
-      a { color: #6ab4f5; }
-      .top-link { color: #777; }
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy · Block Trap</title>
+<meta name="description" content="How Block Trap uses local storage, Apple services and optional Google ads. Manage your privacy choices.">
+<meta name="theme-color" content="#090e20">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="canonical" href="https://umutcrt.github.io/block-trap/privacy.html">
+<meta property="og:title" content="Privacy policy · Block Trap">
+<meta property="og:description" content="How Block Trap uses local storage, Apple services and optional Google ads. Manage your privacy choices.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://umutcrt.github.io/block-trap/privacy.html">
+
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0NCA0NCIgd2lkdGg9IjQ0IiBoZWlnaHQ9IjQ0IiBmaWxsPSJub25lIj48ZyBmaWxsPSIjODJmOGNkIj48cmVjdCB4PSIyIiB5PSIyIiB3aWR0aD0iMTUiIGhlaWdodD0iMjIiIHJ4PSI3LjUiLz48cGF0aCBkPSJNMiAyOGEyMCAyMCAwIDAgMCAzOS02aC0xNGE3IDcgMCAwIDEtMTAgNloiLz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgzMyAxMCkgc2NhbGUoMTEpIiBkPSJNMC0xUS4wOS0uMDguODMgMFEuMDkuMDggMCAxUS0uMDkuMDgtLjgzIDBRLS4wOS0uMDggMC0xWiIgZmlsbD0iI2ZmZTI5NiIvPjwvZz48L3N2Zz4=" type="image/svg+xml">
+<style>
+:root{color-scheme:dark;--base:#090e20;--ink:#f6f8ff;--soft:#bec8df;--dim:#a7b3cf;--edge:#ffffff20;--a:#89f7d4;--glow:100,74,225;--paper:#131c34;--wrap:1150px}
+*{box-sizing:border-box}
+html{background:var(--base);scroll-padding-top:24px;-webkit-text-size-adjust:100%}
+body{margin:0;isolation:isolate;position:relative;background:radial-gradient(ellipse 63% 550px at 78% 250px,rgba(var(--glow),.19),transparent),radial-gradient(ellipse 750px 580px at 5% 5%,#14395336,transparent),var(--base);color:var(--ink);font:16px/1.58 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;min-height:100vh}
+body::before{content:"";position:absolute;inset:0;z-index:-1;background-image:radial-gradient(circle at 61% 18%,#adbafa55 .75px,transparent 1.1px),radial-gradient(circle at 33% 88%,#c4eaff57 .8px,transparent 1.2px);background-size:113px 129px,197px 163px;mask-image:linear-gradient(#0007,#0000 930px);pointer-events:none}
+body[data-game=lockle]{--a:#b4daff;--glow:72,119,207}
+body[data-game=sydra]{--a:#ffda90;--glow:31,128,194}
+body[data-game=echo]{--a:#a5f2c8;--glow:19,149,123}
+a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}
+button,select,summary{font:inherit;color:inherit;cursor:pointer}
+button{border:0;padding:0;background:none}
+a,button,summary{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+a:focus-visible,button:focus-visible,summary:focus-visible,select:focus-visible{outline:3px solid #ffdf7d;outline-offset:5px}
+[hidden]{display:none!important}
+img,svg{vertical-align:middle;max-width:100%}
+a svg,button svg,summary svg{flex-shrink:0}
+h1,h2,h3,p,figure{margin:0}
+h1,h2,h3,.brand,.big,.game b{font-family:ui-rounded,"SF Pro Rounded",-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;line-height:1.07;text-wrap:balance}
+h1{font-size:clamp(48px,7vw,94px);font-weight:850;letter-spacing:-.048em}
+h2{font-size:clamp(26px,3.1vw,40px);letter-spacing:-.042em;font-weight:770}
+h3{font-size:22px;letter-spacing:-.025em}
+p{color:var(--soft);text-wrap:pretty}
+:lang(ja),:lang(zh){letter-spacing:normal}
+.wrap{width:min(var(--wrap),89vw);margin:auto}
+.skip{position:absolute;z-index:10;top:-100px;background:var(--a);padding:10px 16px;color:var(--base)}
+.skip:focus{top:6px}
+header{position:relative;z-index:5}
+.bar,nav,.brand,.row,.pair,.primary,.text,.round,.eyebrow,.game,.gamegrid>div,.lang summary,.mail,.footer,.smalllinks,.docbrand,.breadcrumb{display:flex;align-items:center}
+.bar,.row,.footer{justify-content:space-between;gap:16px}
+.bar{min-height:90px;border-bottom:1px solid var(--edge)}
+.brand,.docbrand,.game,.primary,.text,.lang a,.mail,nav a,.smalllinks a,.breadcrumb a{text-decoration:none}
+.brand{font-size:22px;letter-spacing:-.045em;font-weight:790;gap:11px;white-space:nowrap}
+.brand img{width:35px}
+nav,.smalllinks{gap:clamp(12px,2.45vw,36px);font-size:15px;font-weight:550;color:var(--soft)}
+nav a,.lang summary,.smalllinks a{min-height:44px;display:inline-flex;align-items:center}
+nav a:hover,.smalllinks a:hover,.breadcrumb a:hover,.text:hover,.lang a:hover{color:var(--a)}
+.lang{position:relative}
+summary{list-style:none}
+summary::-webkit-details-marker{display:none}
+.lang summary,.round{border:1px solid var(--edge);background:#ffffff06;border-radius:100px;color:var(--ink);justify-content:center}
+.lang summary{font-size:14px;padding:0 15px;gap:8px;min-height:42px}
+.lang summary:hover,.round:hover{border-color:#ffffff75;background:#ffffff0d}
+.lang[open] summary svg:last-child{transform:rotate(180deg)}
+.lang .options{position:absolute;top:calc(100% + 10px);right:0;min-width:170px;border:1px solid #ffffff35;background:#192341;padding:6px;border-radius:18px;box-shadow:0 16px 50px #02071885}
+.lang a{display:flex;justify-content:space-between;min-height:44px;padding:8px 14px;border-radius:12px}
+.lang a[aria-current]{background:#ffffff10;color:var(--a)}
+.lang a[aria-current]::after{content:"✓"}
+.hero{display:grid;grid-template-columns:1fr 1.04fr;align-items:center;position:relative;padding:clamp(26px,4vh,52px) 0 36px;min-height:455px}
+.copy{z-index:1;position:relative}
+.eyebrow{color:var(--a);font-weight:680;font-size:13px;letter-spacing:.12em;text-transform:uppercase;gap:10px;margin-bottom:19px}
+.eyebrow::before{content:"";width:25px;height:2px;border-radius:3px;background:currentColor}
+.copy p,.intro{font-size:clamp(17px,1.52vw,21px);line-height:1.55;max-width:43ch;margin:22px 0 0}
+.pair{margin-top:32px;gap:12px 26px;flex-wrap:wrap}
+.primary,.text,.mail{gap:10px;font-weight:670;font-size:16px;min-height:50px}
+.primary{justify-content:center;color:#061724;background:var(--a);box-shadow:inset 0 1px #ffffff42,0 6px 28px #66e4bc0c;border-radius:16px;padding:14px 22px;line-height:1.35}
+.primary:hover{filter:brightness(1.08);transform:translateY(-2px)}
+.text{color:var(--ink)}
+.text svg{color:var(--a)}
+.art{position:relative;display:grid;place-items:center;aspect-ratio:640/500}
+.art img{width:110%;max-width:110%;height:auto;position:absolute;filter:drop-shadow(0 18px 19px #07092240)}
+.hero[data-id=echo] h1{font-size:clamp(44px,6vw,77px)}
+.collection{padding:10px 0 64px}
+.collection h2{font-size:clamp(25px,2vw,30px)}
+.controls{display:flex;gap:9px;align-items:center}
+.round{width:44px;height:44px}
+.count{font-size:14px;font-variant-numeric:tabular-nums;color:var(--dim);margin-right:10px}
+.count strong{color:var(--ink);font-weight:650}
+.gamegrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px;margin-top:20px}
+.game{position:relative;gap:14px;min-height:104px;border:1px solid var(--edge);border-radius:23px;padding:17px;background:linear-gradient(118deg,#ffffff0c,#ffffff05);transition:background .2s,border-color .2s,transform .2s}
+.game:hover{background-color:#ffffff0c;transform:translateY(-3px)}
+.game[aria-current]{background:color-mix(in srgb,var(--a) 8%,var(--base));border-color:var(--a);box-shadow:inset 0 0 0 .5px var(--a)}
+.game[aria-current]::after{content:"";width:7px;height:7px;background:var(--a);border-radius:50%;position:absolute;right:14px;top:14px}
+.game img,.docbrand img{border-radius:24%;box-shadow:0 5px 15px #05071840,inset 0 0 0 1px #ffffff1c}
+.game img{width:clamp(44px,4.45vw,62px);height:auto;flex:none}
+.game b{display:block;font-weight:720;font-size:19px;letter-spacing:-.025em}
+.game small{color:var(--soft);display:block;margin-top:5px;font-size:13px;line-height:1.35}
+.contact{display:grid;grid-template-columns:1.3fr 1fr;gap:40px;padding:54px 0;border-top:1px solid var(--edge);align-items:center}
+.contact p{max-width:49ch;margin:16px 0 0}
+.reach{justify-self:end}
+.mail{color:var(--a);width:fit-content;max-width:100%;overflow-wrap:anywhere;font-size:clamp(17px,2vw,23px);letter-spacing:-.02em}
+.mail:hover{text-decoration:underline}
+.contact .smalllinks{gap:18px;flex-wrap:wrap}
+.footer{border-top:1px solid var(--edge);padding:22px 0 35px;color:var(--dim);font-size:14px;flex-wrap:wrap}
+.footer .smalllinks{font-size:14px;flex-wrap:wrap;row-gap:0}
+.docbrand{gap:12px;font-size:20px;letter-spacing:-.045em;font-weight:770;white-space:nowrap}
+.showcase{grid-template-columns:1.1fr 1fr;padding:56px 0 66px}
+.phone{position:relative;margin:auto;width:min(262px,80%);border:6px solid #15182c;box-shadow:0 0 0 2px #8190af,0 20px 60px #0006,inset 0 0 0 2px #02061c;border-radius:38px;background:#060b1f;overflow:hidden}
+.phone img,.shot img{display:block;width:100%;height:auto}
+.device{position:relative;isolation:isolate}
+.device::before{content:"";position:absolute;inset:-5% 0;background:radial-gradient(ellipse,#7179ff51,transparent 68%);z-index:-1}
+.device::after{content:"";position:absolute;inset:20% 4%;z-index:-1;border:1px solid #cdcaff40;border-radius:50%;transform:rotate(-28deg);box-shadow:0 0 0 24px #b0bfff05,0 0 0 60px #b0bfff05}
+.note{font-size:14px;color:var(--dim);margin-top:18px}
+.preview{padding:59px 0 70px;border-top:1px solid var(--edge)}
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:6%;margin:41px 0 0}
+.shot img{border-radius:8% / 4%;border:1px solid #ffffff30;box-shadow:0 15px 42px #05081d77}
+.shot h3{margin:24px 0 10px}
+.shot p{font-size:16px}
+.shot a{display:block}
+.shot a:hover img{border-color:var(--a)}
+.docs{width:min(780px,89vw);margin:auto;padding:46px 0 80px}
+.breadcrumb{font-size:14px;gap:10px;color:var(--dim);margin-bottom:28px;flex-wrap:wrap}
+.breadcrumb a{color:var(--a)}
+.docs h1{font-size:clamp(36px,5.3vw,65px);letter-spacing:-.045em;line-height:1.14}
+.docs h2{font-size:clamp(23px,2.4vw,30px);line-height:1.18;margin:38px 0 12px}
+.docs h3{font-size:21px;margin:30px 0 9px;line-height:1.3}
+.docs p{font-size:17px;line-height:1.72;overflow-wrap:anywhere}
+.docs .note{font-size:15px}
+.panel{padding:clamp(18px,3vw,32px);border-radius:23px;background:linear-gradient(130deg,#1a2941,#151c36);border:1px solid var(--edge);margin:28px 0 36px}
+.panel h2{margin:0 0 10px}
+.faq{border-bottom:1px solid var(--edge)}
+.faq summary{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:72px;padding:19px 0;font-size:18px;font-weight:620;line-height:1.45}
+.faq summary::after{content:"+";color:var(--a);font-size:27px;font-weight:400;line-height:1}
+.faq[open] summary::after{content:"−"}
+.faq summary:hover{color:var(--a)}
+.faq p{padding:0 14px 24px 0}
+.docs .smalllinks{margin-top:18px;gap:0 25px;flex-wrap:wrap;color:var(--a)}
+.docs .smalllinks a{text-decoration:underline}
+:root:not(.js) .controls{display:none}
+:root:not(.js) .hero:not(:first-child){border-top:1px solid var(--edge)}
+@media(max-width:1050px){
+ .gamegrid{gap:10px}.game{padding:14px;gap:10px}.game b{font-size:17px}.game[aria-current]::after{top:8px;right:9px}
+ .game small{font-size:12px}.game{min-height:86px}.art img{width:108%;max-width:108%}.pair{gap:12px 18px}.primary,.text{font-size:15px}
+ .shots{gap:4%}
+}
+@media(max-width:870px){
+ .gamegrid{grid-template-columns:1fr 1fr}.game img{width:52px}.game{gap:15px}.contact{grid-template-columns:1fr;gap:20px}.reach{justify-self:start}
+ .bar{min-height:80px}.hero{grid-template-columns:1.15fr 1fr;min-height:410px}
+ .brand{font-size:20px}.copy p{font-size:17px}.game small{font-size:13px}.pair{margin-top:24px}
+}
+@media(max-width:700px){
+ .wrap,.docs{width:min(90%,540px)}.bar{min-height:72px;gap:6px}.bar nav{font-size:14px;gap:13px}.bar .wide{display:none}
+ .brand,.docbrand{font-size:18px;gap:8px}.brand img{width:28px}.docbrand img{width:33px;height:33px}
+ .lang summary{font-size:13px;padding:0 10px;gap:5px}.lang summary svg:first-child{display:none}
+ .hero{grid-template-columns:1fr;min-height:0;padding:16px 0 31px}
+ .art{grid-row:1;aspect-ratio:1.75;width:100%;max-height:310px;overflow:visible}
+ .art img{height:116%;width:100%;max-width:100%;object-fit:contain}
+ .copy{padding-top:12px}.eyebrow{font-size:11px;margin-bottom:10px}.eyebrow::before{width:18px}
+ h1,.hero[data-id=echo] h1{font-size:clamp(41px,11.8vw,62px)}.copy p{margin-top:12px;font-size:16.5px}
+ .pair{margin-top:20px;gap:10px 19px}.primary,.text{font-size:15px;gap:7px;min-height:48px}.primary{padding:13px 17px}
+ .gamegrid{margin-top:12px;gap:9px}.game{border-radius:17px;min-height:75px;padding:12px 9px;gap:9px}.game b{font-size:15px}.game small{font-size:11.5px;margin-top:3px}.game img{width:40px}
+ .game[aria-current]::after{width:5px;height:5px;top:8px;right:8px}
+ .collection{padding:6px 0 36px}.collection h2{font-size:22px}.controls{gap:7px}.count{font-size:13px;margin-right:3px}
+ .contact{padding:32px 0;gap:13px}.contact p{margin-top:12px}.footer{display:block;padding:19px 0 28px}.footer .smalllinks{column-gap:17px;margin-top:6px}
+ .showcase{padding:32px 0 42px;gap:32px}.showcase .copy{padding:0}.phone{width:214px;border-radius:31px}
+ .preview{padding:36px 0 48px}.shots{grid-template-columns:1fr;gap:26px;margin-top:28px}.shot{display:grid;grid-template-columns:43% 1fr;align-items:center;gap:20px}.shot h3{font-size:20px;margin:0 0 11px}.shot p{font-size:15px}
+ .docs{padding:24px 0 48px}.docs p,.faq summary{font-size:16px}.breadcrumb{margin-bottom:24px}.docs .mail{font-size:16px}
+}
+@media(max-width:400px){
+ .game{gap:7px;padding:10px 8px}.game img{width:34px}.game b{font-size:14.5px}.game small{font-size:11px}.count{display:none}
+ .bar nav{gap:9px;font-size:13px}.brand,.docbrand{font-size:16px;gap:6px}.lang summary{padding:0 8px}.pair{column-gap:14px}.bar .lang summary{min-height:44px}
+}
+@media(max-width:350px){
+ .gamegrid{grid-template-columns:1fr}.bar nav>a{display:none}.shot{grid-template-columns:1fr}.shot img{width:70%;margin:auto}
+}
+@media(prefers-reduced-motion:no-preference){
+ .js .hero:not([hidden]) .art img{animation:enter .58s cubic-bezier(.18,.85,.35,1)}
+ .js .hero:not([hidden]) .copy{animation:show .33s ease-out}
+ @keyframes enter{from{transform:translateY(9px) scale(.978);opacity:.96}to{transform:translateY(0) scale(1);opacity:1}}
+ @keyframes show{from{opacity:.97;transform:translateY(3px)}to{opacity:1;transform:translateY(0)}}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media print{body{color:#15182a;background:white}.bar nav,.footer,.faq summary::after{display:none}.docs{width:100%}.docs p,.docs a,.mail,.docbrand{color:#16203a}.panel{background:white}.faq>p{display:block}}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.big{font-size:clamp(48px,7vw,94px);font-weight:850;letter-spacing:-.048em}
+.hero[data-id=echo] .big{font-size:clamp(44px,6vw,77px)}
+.device .note{text-align:center}
+@media(max-width:700px){.big,.hero[data-id=echo] .big{font-size:clamp(41px,11.8vw,62px)}}
+
+.platform{text-transform:none;letter-spacing:.025em}
+.game small{overflow-wrap:anywhere}
+.game>span{min-width:0}
+.js .lang summary:focus:not(:focus-visible){outline:0}
+@media(min-width:1100px) and (max-height:840px){.bar{min-height:76px}.hero:not(.showcase){padding:18px 0;min-height:415px}.collection{padding-top:0}.gamegrid{margin-top:14px}.art img{width:103%}}
+@media(max-width:700px){.lang .options{max-height:75vh;overflow-y:auto}.hero .eyebrow{flex-wrap:wrap}}
+</style>
+<style>html[lang="en"] [data-l]:not([data-l="en"]){display:none}html[lang="tr"] [data-l]:not([data-l="tr"]){display:none}html[lang="es"] [data-l]:not([data-l="es"]){display:none}html[lang="de"] [data-l]:not([data-l="de"]){display:none}html[lang="ja"] [data-l]:not([data-l="ja"]){display:none}html[lang="zh"] [data-l]:not([data-l="zh"]){display:none}</style>
+<noscript><style>html:has(#en:target) [data-l]{display:none!important}html:has(#en:target) [data-l="en"]{display:revert!important}html:has(#tr:target) [data-l]{display:none!important}html:has(#tr:target) [data-l="tr"]{display:revert!important}html:has(#es:target) [data-l]{display:none!important}html:has(#es:target) [data-l="es"]{display:revert!important}html:has(#de:target) [data-l]{display:none!important}html:has(#de:target) [data-l="de"]{display:revert!important}html:has(#ja:target) [data-l]{display:none!important}html:has(#ja:target) [data-l="ja"]{display:revert!important}html:has(#zh:target) [data-l]{display:none!important}html:has(#zh:target) [data-l="zh"]{display:revert!important}</style></noscript>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://umutcrt.github.io/block-trap/privacy.html", "name": "Privacy policy · Block Trap", "description": "How Block Trap uses local storage, Apple services and optional Google ads. Manage your privacy choices.", "inLanguage": ["en", "tr", "es", "de", "ja", "zh"]}</script>
+
 </head>
 <body>
-
-<nav class="lang-nav" aria-label="Language">
-  <a href="#en">English</a>
-  <span class="sep">·</span>
-  <a href="#tr">Türkçe</a>
-  <span class="sep">·</span>
-  <a href="#es">Español</a>
-  <span class="sep">·</span>
-  <a href="#de">Deutsch</a>
-  <span class="sep">·</span>
-  <a href="#ja">日本語</a>
-  <span class="sep">·</span>
-  <a href="#zh">简体中文</a>
-</nav>
-
-<!-- ============================================================ -->
-<!-- ENGLISH -->
-<!-- ============================================================ -->
-<section id="en" lang="en">
-
-<h1>Privacy Policy — Block Trap: Drain Puzzle</h1>
-<div class="date">Effective date: May 2, 2026</div>
-
-<h2>Summary</h2>
-<p>
-Block Trap: Drain Puzzle ("Block Trap", "the app") is a single-player puzzle game.
-Most gameplay happens on your device with no data leaving it. The only data that
-travels off your device is what is strictly required to deliver three optional
-features: Game Center leaderboards and achievements, iCloud progress sync across
-your own Apple devices, and rewarded video ads from Google AdMob that you choose
-to watch when you run out of drains.
-</p>
-<p>
-We never collect your name, email, phone number, or location. We do not have a
-server. We do not have an account system. We do not sell your data.
-</p>
-
-<h2>Data we do not collect</h2>
-<ul>
-  <li>No name, email address, phone number, or postal address</li>
-  <li>No location data of any kind, precise or coarse</li>
-  <li>No access to your contacts, photos, microphone, or camera</li>
-  <li>No browsing history or search history</li>
-  <li>No health, fitness, or financial data</li>
-  <li>No account creation, sign-in, or login required to play</li>
-</ul>
-
-<h2>Data that stays on your device</h2>
-<p>
-Your gameplay state — best score, total games played, total pieces cleared,
-perfect drain count, epic cascade count, achievement progress, daily play streak,
-sound and haptics preferences, color-blind mode, reduce motion setting — is stored
-locally on your device using Apple's standard UserDefaults storage. This data is
-not transmitted to us. If you delete the app, this data is removed with it.
-</p>
-
-<h2>iCloud Key-Value Store sync (optional)</h2>
-<p>
-If you are signed in to iCloud and have iCloud enabled for Block Trap in your
-device settings, the app uses Apple's iCloud Key-Value Store to sync your
-gameplay statistics (best score, lifetime totals, achievements, daily streak,
-list of dates you have played) across your own Apple devices. This communication
-happens directly between your device and Apple's servers. We do not have access
-to this data and we do not store it on any server we control.
-</p>
-<p>
-You can disable this sync at any time inside the app's Settings, or by turning
-off iCloud for Block Trap in your device settings.
-</p>
-
-<h2>Game Center (optional)</h2>
-<p>
-If you are signed in to Game Center, the app uses Apple's Game Center services
-to submit your scores to leaderboards and to track achievement progress.
-The app sends to Apple only the information needed for these features:
-your final score at game end, achievement completion percentages, and the
-count of distinct days you have opened the app (used for the "Play 7 Days"
-achievement). This communication happens directly between your device and Apple.
-We do not have access to your Apple ID or to other Game Center data.
-</p>
-<p>
-You can disable Game Center at any time in your device settings.
-</p>
-
-<h2>Rewarded video ads (Google AdMob)</h2>
-<p>
-When you run out of drains and the game would otherwise end, the app may offer
-you the option to watch a short video advertisement in exchange for one
-additional drain. Watching ads is always optional. You can decline the offer
-and end the game instead. The app limits this option to two rewarded ads per
-gameplay session.
-</p>
-<p>
-These advertisements are delivered by Google AdMob, a third-party ad network.
-When you tap the "Watch ad" button, the app requests an ad from Google. To
-deliver and measure the ad, Google AdMob may collect:
-</p>
-<ul>
-  <li>The device's advertising identifier (IDFA) if you have granted permission via the Apple App Tracking Transparency prompt</li>
-  <li>Coarse, IP-based geographic information used by Google to comply with regional advertising rules</li>
-  <li>Information about which ads were shown, viewed, or clicked, and how long they were watched</li>
-  <li>Standard device information such as device type, operating system version, and language</li>
-</ul>
-<p>
-Google may use this information for advertising, advertising measurement, and
-fraud prevention purposes. Google's handling of this data is governed by
-Google's own privacy policy:
-<a href="https://policies.google.com/privacy" target="_blank" rel="noopener">
-https://policies.google.com/privacy</a>.
-</p>
-<p>
-The first time you tap "Watch ad," iOS will display the App Tracking
-Transparency prompt and ask whether you permit the app to track you across
-other companies' apps and websites. If you choose "Ask App Not to Track,"
-ads will still be available, but they will be non-personalized — Google will
-not use the IDFA to build a cross-app profile of you. You can change this
-choice at any time in iOS Settings → Privacy &amp; Security → Tracking.
-</p>
-
-<h2>Sharing feature</h2>
-<p>
-After a game ends, you can choose to share an image of your result through
-the system share sheet. The app generates this image on your device and hands
-it to iOS to deliver wherever you choose (Messages, Mail, social apps, etc.).
-The shared image contains your score, the date, and aggregate statistics from
-that single run. The app does not receive or track shared content. You decide
-where it goes.
-</p>
-
-<h2>Crash and performance diagnostics</h2>
-<p>
-The Google AdMob SDK collects basic crash and performance data internally to
-measure ad delivery reliability. This data is used by Google for diagnostics
-and is not linked to your identity by us. We do not run any additional crash
-reporting service of our own.
-</p>
-
-<h2>Tracking</h2>
-<p>
-The only tracking that takes place in Block Trap is the optional advertising
-identifier collection performed by Google AdMob, and only if you grant
-permission via the App Tracking Transparency prompt. We do not perform
-tracking ourselves and we do not share data with data brokers. If you
-decline tracking, the app's gameplay is fully unaffected — you can continue
-to play, share results, sync via iCloud, and use Game Center exactly as
-before.
-</p>
-
-<h2>Data retention and deletion</h2>
-<p>
-Data stored on your device is removed when you delete the app. Data stored
-in iCloud Key-Value Store remains until you reset it from the app's Settings
-("Reset stats") or until you remove it from iCloud in your device settings.
-Game Center data is managed by Apple under Apple's privacy policy. Ad-related
-data held by Google AdMob is managed by Google under Google's privacy policy.
-We do not store any of this data on a server we control, so we have nothing
-to delete on our end.
-</p>
-
-<h2>Third-party services and SDKs</h2>
-<p>
-Block Trap uses the following third-party components:
-</p>
-<ul>
-  <li>
-    <strong>Google Mobile Ads SDK (AdMob)</strong> — delivers optional rewarded
-    video ads. See
-    <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">
-    Google's privacy policy</a>.
-  </li>
-  <li>
-    <strong>Apple Game Center</strong> — leaderboards and achievements.
-    Operated by Apple under Apple's privacy policy.
-  </li>
-  <li>
-    <strong>Apple iCloud Key-Value Store</strong> — cross-device sync.
-    Operated by Apple under Apple's privacy policy.
-  </li>
-</ul>
-
-<h2>Children's privacy</h2>
-<p>
-Block Trap is suitable for all ages and contains no content directed
-specifically at children under 13. We do not knowingly collect personal
-information from anyone, including children. The rewarded ad feature is
-opt-in and rate-limited; ads served by Google AdMob are subject to Google's
-content policies.
-</p>
-
-<h2>Your choices</h2>
-<ul>
-  <li>You can decline App Tracking Transparency to receive only non-personalized ads</li>
-  <li>You can disable iCloud sync inside the app's Settings or in iOS Settings</li>
-  <li>You can sign out of Game Center in iOS Settings to stop submitting scores and achievements</li>
-  <li>You can reset all on-device statistics from the app's Settings</li>
-  <li>You can delete the app to remove all on-device data</li>
-</ul>
-
-<h2>Changes to this policy</h2>
-<p>
-If this policy changes, updates will be posted on this page with a new
-effective date. Material changes will also be reflected in the app where
-appropriate.
-</p>
-
-<h2>Contact</h2>
-<p>
-Questions or concerns about this policy can be sent to
-<a href="mailto:umutcorut@gmail.com">umutcorut@gmail.com</a>.
-</p>
-
-<a class="top-link" href="#en">↑ Top</a>
-
-</section>
-
-<!-- ============================================================ -->
-<!-- TÜRKÇE -->
-<!-- ============================================================ -->
-<section id="tr" lang="tr">
-
-<h1>Gizlilik Politikası — Block Trap: Drain Puzzle</h1>
-<div class="date">Yürürlük tarihi: 2 Mayıs 2026</div>
-
-<h2>Özet</h2>
-<p>
-Block Trap: Drain Puzzle ("Block Trap", "uygulama") tek oyunculu bir bulmaca
-oyunudur. Oyun deneyiminin büyük çoğunluğu cihazında gerçekleşir; veri
-cihazından çıkmaz. Cihazından çıkan tek veri, üç isteğe bağlı özelliği
-sağlamak için zorunlu olandır: Game Center liderlik tabloları ve başarımlar,
-kendi Apple cihazların arasında iCloud ile ilerleme senkronizasyonu, ve
-boşaltım haklarınız tükendiğinde izlemeyi seçtiğin Google AdMob ödüllü video
-reklamları.
-</p>
-<p>
-Adını, e-postanı, telefon numaranı veya konumunu hiçbir zaman toplamayız.
-Sunucumuz yok. Hesap sistemimiz yok. Verilerini satmayız.
-</p>
-
-<h2>Toplamadığımız veriler</h2>
-<ul>
-  <li>İsim, e-posta adresi, telefon numarası veya posta adresi yok</li>
-  <li>Hassas veya yaklaşık hiçbir konum verisi yok</li>
-  <li>Kişiler, fotoğraflar, mikrofon veya kameraya erişim yok</li>
-  <li>Tarayıcı veya arama geçmişi yok</li>
-  <li>Sağlık, fitness veya finansal veri yok</li>
-  <li>Oynamak için hesap oluşturma, kayıt veya giriş gerekmez</li>
-</ul>
-
-<h2>Cihazında kalan veriler</h2>
-<p>
-Oyun durumun — en iyi skor, toplam oynanan oyun sayısı, toplam temizlenen
-parça sayısı, mükemmel boşaltım sayısı, epik çığ sayısı, başarım ilerlemesi,
-günlük oynama serisi, ses ve haptic tercihleri, renk körü modu, hareket
-azaltma ayarı — Apple'ın standart UserDefaults depolaması kullanılarak
-cihazında yerel olarak saklanır. Bu veri bize iletilmez. Uygulamayı silersen
-bu veri de silinir.
-</p>
-
-<h2>iCloud Key-Value Store senkronizasyonu (isteğe bağlı)</h2>
-<p>
-iCloud'a giriş yapmışsan ve cihaz ayarlarında Block Trap için iCloud'u
-etkinleştirmişsen, uygulama oyun istatistiklerini (en iyi skor, ömür boyu
-toplamlar, başarımlar, günlük seri, oynadığın tarih listesi) kendi Apple
-cihazların arasında senkronize etmek için Apple'ın iCloud Key-Value Store'unu
-kullanır. Bu iletişim doğrudan cihazınla Apple'ın sunucuları arasında
-gerçekleşir. Bu veriye erişimimiz yoktur ve bunu kontrolümüzdeki herhangi
-bir sunucuda saklamayız.
-</p>
-<p>
-Bu senkronizasyonu istediğin zaman uygulamanın Ayarlar bölümünden veya cihaz
-ayarlarında Block Trap için iCloud'u kapatarak devre dışı bırakabilirsin.
-</p>
-
-<h2>Game Center (isteğe bağlı)</h2>
-<p>
-Game Center'a giriş yapmışsan, uygulama skorlarını liderlik tablolarına
-göndermek ve başarım ilerlemesini takip etmek için Apple'ın Game Center
-hizmetlerini kullanır. Uygulama Apple'a yalnızca bu özellikler için gerekli
-bilgileri gönderir: oyun sonundaki nihai skorun, başarım tamamlama yüzdeleri
-ve uygulamayı açtığın farklı günlerin sayısı ("7 Gün Oyna" başarımı için
-kullanılır). Bu iletişim doğrudan cihazınla Apple arasında gerçekleşir.
-Apple Kimliğine veya diğer Game Center verilerine erişimimiz yoktur.
-</p>
-<p>
-Game Center'ı istediğin zaman cihaz ayarlarından devre dışı bırakabilirsin.
-</p>
-
-<h2>Ödüllü video reklamlar (Google AdMob)</h2>
-<p>
-Boşaltım haklarınız tükendiğinde ve oyun aksi takdirde sona erecekken,
-uygulama bir ek boşaltım karşılığında kısa bir video reklam izleme seçeneği
-sunabilir. Reklam izlemek her zaman isteğe bağlıdır. Teklifi reddedip oyunu
-bitirebilirsin. Uygulama bu seçeneği oyun oturumu başına iki ödüllü reklam
-ile sınırlar.
-</p>
-<p>
-Bu reklamlar üçüncü taraf bir reklam ağı olan Google AdMob tarafından
-sunulur. "Reklam izle" düğmesine dokunduğunda, uygulama Google'dan bir
-reklam ister. Reklamı sunmak ve ölçmek için Google AdMob şunları
-toplayabilir:
-</p>
-<ul>
-  <li>Apple App Tracking Transparency istemi aracılığıyla izin verdiysen cihazın reklam tanımlayıcısı (IDFA)</li>
-  <li>Google'ın bölgesel reklam kurallarına uymak için kullandığı IP tabanlı yaklaşık coğrafi bilgi</li>
-  <li>Hangi reklamların gösterildiği, görüntülendiği veya tıklandığı ve ne kadar süre izlendikleri hakkında bilgi</li>
-  <li>Cihaz tipi, işletim sistemi sürümü ve dil gibi standart cihaz bilgileri</li>
-</ul>
-<p>
-Google bu bilgileri reklamcılık, reklam ölçümü ve dolandırıcılık önleme
-amaçlarıyla kullanabilir. Google'ın bu verileri işlemesi Google'ın kendi
-gizlilik politikası kapsamındadır:
-<a href="https://policies.google.com/privacy" target="_blank" rel="noopener">
-https://policies.google.com/privacy</a>.
-</p>
-<p>
-"Reklam izle"ye ilk dokunduğunda, iOS App Tracking Transparency istemini
-gösterir ve uygulamanın seni diğer şirketlerin uygulamaları ve web siteleri
-arasında izlemesine izin verip vermediğini sorar. "Uygulamadan İzlememesini
-İste" seçersen, reklamlar yine de mevcut olur ancak kişiselleştirilmemiş
-olur — Google IDFA'yı senin uygulamalar arası profilini oluşturmak için
-kullanmaz. Bu seçimi istediğin zaman iOS Ayarlar → Gizlilik ve Güvenlik →
-İzleme bölümünden değiştirebilirsin.
-</p>
-
-<h2>Paylaşım özelliği</h2>
-<p>
-Bir oyun bittikten sonra, sistem paylaşım menüsü aracılığıyla sonucunun bir
-görüntüsünü paylaşmayı seçebilirsin. Uygulama bu görüntüyü cihazında
-oluşturur ve seçtiğin yere (Mesajlar, Posta, sosyal uygulamalar vb.)
-iletmesi için iOS'a teslim eder. Paylaşılan görüntü skorunu, tarihi ve o
-tek oyundaki toplam istatistikleri içerir. Uygulama paylaşılan içeriği
-almaz veya takip etmez. Nereye gideceğine sen karar verirsin.
-</p>
-
-<h2>Çökme ve performans tanılaması</h2>
-<p>
-Google AdMob SDK'sı reklam sunum güvenilirliğini ölçmek için temel çökme
-ve performans verilerini dahili olarak toplar. Bu veri Google tarafından
-tanılama için kullanılır ve bizim tarafımızdan kimliğinle ilişkilendirilmez.
-Kendi adımıza ek bir çökme raporlama hizmeti çalıştırmıyoruz.
-</p>
-
-<h2>İzleme</h2>
-<p>
-Block Trap'te gerçekleşen tek izleme, Google AdMob tarafından gerçekleştirilen
-ve yalnızca App Tracking Transparency istemi aracılığıyla izin verirsen
-geçerli olan isteğe bağlı reklam tanımlayıcısı toplama işlemidir. Biz
-kendimiz izleme yapmayız ve veri brokerlarıyla veri paylaşmayız. İzlemeyi
-reddedersen, uygulamanın oyunu tamamen etkilenmez — eskisi gibi oynamaya,
-sonuçları paylaşmaya, iCloud üzerinden senkronize etmeye ve Game Center'ı
-kullanmaya devam edebilirsin.
-</p>
-
-<h2>Veri saklama ve silme</h2>
-<p>
-Cihazında saklanan veri uygulamayı sildiğinde kaldırılır. iCloud Key-Value
-Store'da saklanan veri, uygulamanın Ayarlar bölümünden ("İstatistikleri
-sıfırla") sıfırlayana veya cihaz ayarlarından iCloud'dan kaldırana kadar
-kalır. Game Center verisi Apple tarafından Apple'ın gizlilik politikası
-kapsamında yönetilir. Google AdMob tarafından tutulan reklamla ilgili veri
-Google tarafından Google'ın gizlilik politikası kapsamında yönetilir. Bu
-verilerin hiçbirini kontrolümüzdeki bir sunucuda saklamadığımız için, kendi
-tarafımızda silecek bir şey yoktur.
-</p>
-
-<h2>Üçüncü taraf hizmetler ve SDK'lar</h2>
-<p>
-Block Trap aşağıdaki üçüncü taraf bileşenleri kullanır:
-</p>
-<ul>
-  <li>
-    <strong>Google Mobile Ads SDK (AdMob)</strong> — isteğe bağlı ödüllü
-    video reklamları sunar.
-    <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">
-    Google'ın gizlilik politikası</a>.
-  </li>
-  <li>
-    <strong>Apple Game Center</strong> — liderlik tabloları ve başarımlar.
-    Apple tarafından Apple'ın gizlilik politikası kapsamında işletilir.
-  </li>
-  <li>
-    <strong>Apple iCloud Key-Value Store</strong> — cihazlar arası
-    senkronizasyon. Apple tarafından Apple'ın gizlilik politikası
-    kapsamında işletilir.
-  </li>
-</ul>
-
-<h2>Çocukların gizliliği</h2>
-<p>
-Block Trap her yaş için uygundur ve özellikle 13 yaşın altındaki çocuklara
-yönelik herhangi bir içerik içermez. Çocuklar dahil hiç kimseden bilerek
-kişisel bilgi toplamayız. Ödüllü reklam özelliği opt-in ve oran sınırlıdır;
-Google AdMob tarafından sunulan reklamlar Google'ın içerik politikalarına
-tabidir.
-</p>
-
-<h2>Tercihlerin</h2>
-<ul>
-  <li>Yalnızca kişiselleştirilmemiş reklam almak için App Tracking Transparency'i reddedebilirsin</li>
-  <li>iCloud senkronizasyonunu uygulamanın Ayarlar bölümünden veya iOS Ayarlar'dan devre dışı bırakabilirsin</li>
-  <li>Skor ve başarım gönderimini durdurmak için iOS Ayarlar'dan Game Center'dan çıkış yapabilirsin</li>
-  <li>Tüm cihaz üstü istatistikleri uygulamanın Ayarlar bölümünden sıfırlayabilirsin</li>
-  <li>Tüm cihaz üstü verileri kaldırmak için uygulamayı silebilirsin</li>
-</ul>
-
-<h2>Bu politikadaki değişiklikler</h2>
-<p>
-Bu politika değişirse, güncellemeler bu sayfada yeni bir yürürlük tarihi
-ile yayınlanacaktır. Önemli değişiklikler uygun olduğunda uygulamada da
-yansıtılacaktır.
-</p>
-
-<h2>İletişim</h2>
-<p>
-Bu politika hakkında soru veya endişelerini
-<a href="mailto:umutcorut@gmail.com">umutcorut@gmail.com</a> adresine
-gönderebilirsin.
-</p>
-
-<a class="top-link" href="#en">↑ Üst</a>
-
-</section>
-
-<!-- ============================================================ -->
-<!-- ESPAÑOL -->
-<!-- ============================================================ -->
-<section id="es" lang="es">
-
-<h1>Política de Privacidad — Block Trap: Drain Puzzle</h1>
-<div class="date">Fecha de entrada en vigor: 2 de mayo de 2026</div>
-
-<h2>Resumen</h2>
-<p>
-Block Trap: Drain Puzzle ("Block Trap", "la app") es un juego de puzles para
-un solo jugador. La mayor parte del juego ocurre en tu dispositivo sin que
-los datos salgan de él. Los únicos datos que salen de tu dispositivo son
-los estrictamente necesarios para ofrecer tres funciones opcionales: las
-clasificaciones y logros de Game Center, la sincronización del progreso a
-través de iCloud entre tus propios dispositivos Apple, y los anuncios de
-vídeo recompensados de Google AdMob que decidas ver cuando te quedes sin
-drenajes.
-</p>
-<p>
-Nunca recopilamos tu nombre, correo electrónico, número de teléfono ni
-ubicación. No tenemos servidor. No tenemos sistema de cuentas. No vendemos
-tus datos.
-</p>
-
-<h2>Datos que no recopilamos</h2>
-<ul>
-  <li>Sin nombre, dirección de correo electrónico, número de teléfono ni dirección postal</li>
-  <li>Sin datos de ubicación de ningún tipo, ni precisos ni aproximados</li>
-  <li>Sin acceso a tus contactos, fotos, micrófono ni cámara</li>
-  <li>Sin historial de navegación ni de búsqueda</li>
-  <li>Sin datos de salud, fitness ni financieros</li>
-  <li>No se requiere crear cuenta, registrarse ni iniciar sesión para jugar</li>
-</ul>
-
-<h2>Datos que permanecen en tu dispositivo</h2>
-<p>
-Tu estado de juego — mejor puntuación, total de partidas jugadas, total de
-piezas eliminadas, número de drenajes perfectos, número de cascadas épicas,
-progreso de logros, racha diaria, preferencias de sonido y vibraciones,
-modo daltónico, ajuste de reducción de movimiento — se guarda localmente en
-tu dispositivo usando el almacenamiento estándar UserDefaults de Apple.
-Estos datos no se transmiten a nosotros. Si eliminas la app, estos datos
-se eliminan con ella.
-</p>
-
-<h2>Sincronización de iCloud Key-Value Store (opcional)</h2>
-<p>
-Si has iniciado sesión en iCloud y tienes iCloud activado para Block Trap
-en los ajustes de tu dispositivo, la app utiliza el iCloud Key-Value Store
-de Apple para sincronizar tus estadísticas de juego (mejor puntuación,
-totales de por vida, logros, racha diaria, lista de fechas en las que has
-jugado) entre tus propios dispositivos Apple. Esta comunicación se realiza
-directamente entre tu dispositivo y los servidores de Apple. No tenemos
-acceso a estos datos y no los almacenamos en ningún servidor que controlemos.
-</p>
-<p>
-Puedes desactivar esta sincronización en cualquier momento dentro de los
-Ajustes de la app, o desactivando iCloud para Block Trap en los ajustes
-de tu dispositivo.
-</p>
-
-<h2>Game Center (opcional)</h2>
-<p>
-Si has iniciado sesión en Game Center, la app utiliza los servicios de
-Game Center de Apple para enviar tus puntuaciones a las clasificaciones
-y para hacer seguimiento del progreso de los logros. La app envía a Apple
-solo la información necesaria para estas funciones: tu puntuación final
-al terminar la partida, los porcentajes de finalización de logros y el
-número de días distintos en los que has abierto la app (utilizado para
-el logro "Jugar 7 días"). Esta comunicación se realiza directamente entre
-tu dispositivo y Apple. No tenemos acceso a tu Apple ID ni a otros datos
-de Game Center.
-</p>
-<p>
-Puedes desactivar Game Center en cualquier momento en los ajustes de tu
-dispositivo.
-</p>
-
-<h2>Anuncios de vídeo recompensados (Google AdMob)</h2>
-<p>
-Cuando te quedas sin drenajes y la partida acabaría de otro modo, la app
-puede ofrecerte la opción de ver un anuncio de vídeo corto a cambio de un
-drenaje adicional. Ver anuncios siempre es opcional. Puedes rechazar la
-oferta y terminar la partida. La app limita esta opción a dos anuncios
-recompensados por sesión de juego.
-</p>
-<p>
-Estos anuncios son entregados por Google AdMob, una red publicitaria de
-terceros. Cuando tocas el botón "Ver anuncio", la app solicita un anuncio
-a Google. Para entregar y medir el anuncio, Google AdMob puede recopilar:
-</p>
-<ul>
-  <li>El identificador de publicidad del dispositivo (IDFA) si has otorgado permiso a través del aviso de App Tracking Transparency de Apple</li>
-  <li>Información geográfica aproximada basada en IP que Google utiliza para cumplir con las normas regionales de publicidad</li>
-  <li>Información sobre qué anuncios se mostraron, vieron o se hizo clic, y cuánto tiempo se vieron</li>
-  <li>Información estándar del dispositivo, como tipo de dispositivo, versión del sistema operativo e idioma</li>
-</ul>
-<p>
-Google puede usar esta información para fines de publicidad, medición
-publicitaria y prevención del fraude. El tratamiento que Google hace de
-estos datos se rige por la propia política de privacidad de Google:
-<a href="https://policies.google.com/privacy" target="_blank" rel="noopener">
-https://policies.google.com/privacy</a>.
-</p>
-<p>
-La primera vez que tocas "Ver anuncio", iOS mostrará el aviso de App
-Tracking Transparency y te preguntará si permites que la app te rastree
-a través de las apps y sitios web de otras empresas. Si eliges "Pedirle
-a la app que no rastree", los anuncios seguirán estando disponibles, pero
-no estarán personalizados — Google no usará el IDFA para crear un perfil
-tuyo entre apps. Puedes cambiar esta elección en cualquier momento en
-Ajustes de iOS → Privacidad y seguridad → Rastreo.
-</p>
-
-<h2>Función de compartir</h2>
-<p>
-Cuando termina una partida, puedes elegir compartir una imagen del
-resultado a través del menú de compartir del sistema. La app genera esta
-imagen en tu dispositivo y se la entrega a iOS para que se envíe a donde
-elijas (Mensajes, Mail, apps sociales, etc.). La imagen compartida contiene
-tu puntuación, la fecha y las estadísticas agregadas de esa partida. La
-app no recibe ni rastrea el contenido compartido. Tú decides adónde va.
-</p>
-
-<h2>Diagnósticos de fallos y rendimiento</h2>
-<p>
-El SDK de Google AdMob recopila datos básicos de fallos y rendimiento
-internamente para medir la fiabilidad de la entrega de anuncios. Estos
-datos son utilizados por Google para diagnósticos y no están vinculados
-a tu identidad por nuestra parte. No ejecutamos ningún servicio adicional
-de informes de fallos por nuestra parte.
-</p>
-
-<h2>Rastreo</h2>
-<p>
-El único rastreo que tiene lugar en Block Trap es la recopilación opcional
-del identificador de publicidad realizada por Google AdMob, y solo si
-concedes permiso a través del aviso de App Tracking Transparency. No
-realizamos rastreo por nuestra parte y no compartimos datos con corredores
-de datos. Si rechazas el rastreo, el juego de la app no se ve afectado en
-absoluto — puedes seguir jugando, compartir resultados, sincronizar a
-través de iCloud y usar Game Center exactamente como antes.
-</p>
-
-<h2>Conservación y eliminación de datos</h2>
-<p>
-Los datos almacenados en tu dispositivo se eliminan cuando borras la app.
-Los datos almacenados en iCloud Key-Value Store permanecen hasta que los
-restablezcas desde los Ajustes de la app ("Restablecer estadísticas") o
-hasta que los elimines de iCloud en los ajustes de tu dispositivo. Los
-datos de Game Center son gestionados por Apple bajo la política de
-privacidad de Apple. Los datos relacionados con anuncios que tiene Google
-AdMob son gestionados por Google bajo la política de privacidad de Google.
-No almacenamos ninguno de estos datos en un servidor que controlemos, por
-lo que no tenemos nada que eliminar por nuestra parte.
-</p>
-
-<h2>Servicios y SDK de terceros</h2>
-<p>
-Block Trap utiliza los siguientes componentes de terceros:
-</p>
-<ul>
-  <li>
-    <strong>Google Mobile Ads SDK (AdMob)</strong> — entrega anuncios de
-    vídeo recompensados opcionales.
-    <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">
-    Política de privacidad de Google</a>.
-  </li>
-  <li>
-    <strong>Apple Game Center</strong> — clasificaciones y logros. Operado
-    por Apple bajo la política de privacidad de Apple.
-  </li>
-  <li>
-    <strong>Apple iCloud Key-Value Store</strong> — sincronización entre
-    dispositivos. Operado por Apple bajo la política de privacidad de Apple.
-  </li>
-</ul>
-
-<h2>Privacidad de los niños</h2>
-<p>
-Block Trap es apto para todas las edades y no contiene contenido
-específicamente dirigido a niños menores de 13 años. No recopilamos
-conscientemente información personal de nadie, incluidos los niños. La
-función de anuncios recompensados es opcional y limitada en frecuencia;
-los anuncios servidos por Google AdMob están sujetos a las políticas de
-contenido de Google.
-</p>
-
-<h2>Tus opciones</h2>
-<ul>
-  <li>Puedes rechazar App Tracking Transparency para recibir solo anuncios no personalizados</li>
-  <li>Puedes desactivar la sincronización de iCloud dentro de los Ajustes de la app o en Ajustes de iOS</li>
-  <li>Puedes cerrar sesión en Game Center en Ajustes de iOS para dejar de enviar puntuaciones y logros</li>
-  <li>Puedes restablecer todas las estadísticas del dispositivo desde los Ajustes de la app</li>
-  <li>Puedes eliminar la app para borrar todos los datos del dispositivo</li>
-</ul>
-
-<h2>Cambios en esta política</h2>
-<p>
-Si esta política cambia, las actualizaciones se publicarán en esta página
-con una nueva fecha de entrada en vigor. Los cambios significativos
-también se reflejarán en la app cuando corresponda.
-</p>
-
-<h2>Contacto</h2>
-<p>
-Las preguntas o inquietudes sobre esta política se pueden enviar a
-<a href="mailto:umutcorut@gmail.com">umutcorut@gmail.com</a>.
-</p>
-
-<a class="top-link" href="#en">↑ Arriba</a>
-
-</section>
-
-<!-- ============================================================ -->
-<!-- DEUTSCH -->
-<!-- ============================================================ -->
-<section id="de" lang="de">
-
-<h1>Datenschutzerklärung — Block Trap: Drain Puzzle</h1>
-<div class="date">Gültig ab: 2. Mai 2026</div>
-
-<h2>Zusammenfassung</h2>
-<p>
-Block Trap: Drain Puzzle ("Block Trap", "die App") ist ein
-Einzelspieler-Puzzlespiel. Der Großteil des Spielgeschehens findet auf
-deinem Gerät statt, ohne dass Daten dein Gerät verlassen. Die einzigen
-Daten, die dein Gerät verlassen, sind diejenigen, die für drei optionale
-Funktionen unbedingt erforderlich sind: Game Center Bestenlisten und
-Erfolge, iCloud-Fortschrittssynchronisation zwischen deinen eigenen
-Apple-Geräten und belohnte Videowerbung von Google AdMob, die du dir
-ansehen kannst, wenn dir die Entleerungen ausgehen.
-</p>
-<p>
-Wir erfassen niemals deinen Namen, deine E-Mail, deine Telefonnummer oder
-deinen Standort. Wir haben keinen Server. Wir haben kein Konto-System.
-Wir verkaufen deine Daten nicht.
-</p>
-
-<h2>Daten, die wir nicht erfassen</h2>
-<ul>
-  <li>Kein Name, keine E-Mail-Adresse, keine Telefonnummer und keine Postanschrift</li>
-  <li>Keine Standortdaten jeglicher Art, weder genau noch grob</li>
-  <li>Kein Zugriff auf deine Kontakte, Fotos, Mikrofon oder Kamera</li>
-  <li>Kein Browser- oder Suchverlauf</li>
-  <li>Keine Gesundheits-, Fitness- oder Finanzdaten</li>
-  <li>Keine Kontoerstellung, Anmeldung oder Login zum Spielen erforderlich</li>
-</ul>
-
-<h2>Daten, die auf deinem Gerät bleiben</h2>
-<p>
-Dein Spielstand — beste Punktzahl, Gesamtzahl der gespielten Spiele,
-Gesamtzahl der entfernten Steine, Anzahl perfekter Entleerungen, Anzahl
-epischer Kaskaden, Erfolgsfortschritt, tägliche Spielserie, Sound- und
-Haptik-Einstellungen, Farbenblind-Modus, Bewegungsreduzierung — wird
-lokal auf deinem Gerät über Apples Standard-UserDefaults-Speicher
-gespeichert. Diese Daten werden nicht an uns übertragen. Wenn du die App
-löschst, werden diese Daten mit ihr entfernt.
-</p>
-
-<h2>iCloud Key-Value Store Synchronisation (optional)</h2>
-<p>
-Wenn du in iCloud angemeldet bist und iCloud für Block Trap in den
-Geräteeinstellungen aktiviert ist, verwendet die App Apples iCloud
-Key-Value Store, um deine Spielstatistiken (beste Punktzahl, lebenslange
-Summen, Erfolge, tägliche Serie, Liste der Spieltage) zwischen deinen
-eigenen Apple-Geräten zu synchronisieren. Diese Kommunikation findet
-direkt zwischen deinem Gerät und Apples Servern statt. Wir haben keinen
-Zugriff auf diese Daten und speichern sie auf keinem von uns
-kontrollierten Server.
-</p>
-<p>
-Du kannst diese Synchronisation jederzeit in den Einstellungen der App
-oder durch Deaktivieren von iCloud für Block Trap in den
-Geräteeinstellungen deaktivieren.
-</p>
-
-<h2>Game Center (optional)</h2>
-<p>
-Wenn du im Game Center angemeldet bist, verwendet die App Apples Game
-Center-Dienste, um deine Punktzahlen an Bestenlisten zu übermitteln und
-Erfolgsfortschritt zu verfolgen. Die App sendet an Apple nur die für
-diese Funktionen erforderlichen Informationen: deine Endpunktzahl bei
-Spielende, Erfolgsabschlussprozentsätze und die Anzahl unterschiedlicher
-Tage, an denen du die App geöffnet hast (verwendet für den Erfolg
-"7 Tage spielen"). Diese Kommunikation findet direkt zwischen deinem
-Gerät und Apple statt. Wir haben keinen Zugriff auf deine Apple-ID oder
-andere Game Center-Daten.
-</p>
-<p>
-Du kannst Game Center jederzeit in den Geräteeinstellungen deaktivieren.
-</p>
-
-<h2>Belohnte Videowerbung (Google AdMob)</h2>
-<p>
-Wenn dir die Entleerungen ausgehen und das Spiel sonst enden würde, kann
-die App dir die Möglichkeit bieten, im Austausch für eine zusätzliche
-Entleerung einen kurzen Videospot anzusehen. Werbung anzusehen ist immer
-optional. Du kannst das Angebot ablehnen und das Spiel beenden. Die App
-begrenzt diese Option auf zwei belohnte Werbespots pro Spielsitzung.
-</p>
-<p>
-Diese Werbung wird von Google AdMob, einem Drittanbieter-Werbenetzwerk,
-ausgeliefert. Wenn du auf "Werbung ansehen" tippst, fordert die App
-Werbung von Google an. Um Werbung auszuliefern und zu messen, kann
-Google AdMob Folgendes erfassen:
-</p>
-<ul>
-  <li>Den Werbe-Identifier (IDFA) des Geräts, wenn du über die App Tracking Transparency-Aufforderung von Apple zugestimmt hast</li>
-  <li>Grobe, IP-basierte geografische Informationen, die Google zur Einhaltung regionaler Werberegeln verwendet</li>
-  <li>Informationen darüber, welche Anzeigen gezeigt, gesehen oder angeklickt wurden und wie lange sie angesehen wurden</li>
-  <li>Standardgeräteinformationen wie Gerätetyp, Betriebssystemversion und Sprache</li>
-</ul>
-<p>
-Google darf diese Informationen für Werbung, Werbemessung und
-Betrugsprävention verwenden. Die Verarbeitung dieser Daten durch Google
-unterliegt der Google-eigenen Datenschutzerklärung:
-<a href="https://policies.google.com/privacy" target="_blank" rel="noopener">
-https://policies.google.com/privacy</a>.
-</p>
-<p>
-Beim ersten Tippen auf "Werbung ansehen" zeigt iOS die App Tracking
-Transparency-Aufforderung an und fragt, ob du der App erlaubst, dich
-über die Apps und Websites anderer Unternehmen hinweg zu verfolgen. Wenn
-du "App bitten, nicht zu verfolgen" wählst, sind Anzeigen weiterhin
-verfügbar, aber nicht personalisiert — Google verwendet die IDFA nicht,
-um ein App-übergreifendes Profil von dir zu erstellen. Du kannst diese
-Auswahl jederzeit unter iOS-Einstellungen → Datenschutz &amp; Sicherheit →
-Tracking ändern.
-</p>
-
-<h2>Teilen-Funktion</h2>
-<p>
-Nachdem ein Spiel beendet ist, kannst du wählen, ein Bild deines
-Ergebnisses über das System-Teilen-Menü zu teilen. Die App generiert
-dieses Bild auf deinem Gerät und übergibt es an iOS, um es dorthin zu
-liefern, wo du wählst (Nachrichten, Mail, soziale Apps usw.). Das geteilte
-Bild enthält deine Punktzahl, das Datum und Gesamtstatistiken aus diesem
-einzelnen Spiel. Die App empfängt oder verfolgt geteilten Inhalt nicht.
-Du entscheidest, wohin er geht.
-</p>
-
-<h2>Crash- und Leistungsdiagnose</h2>
-<p>
-Das Google AdMob SDK erfasst intern grundlegende Crash- und
-Leistungsdaten, um die Zuverlässigkeit der Anzeigenauslieferung zu
-messen. Diese Daten werden von Google zu Diagnosezwecken verwendet und
-werden von uns nicht mit deiner Identität verknüpft. Wir betreiben keinen
-zusätzlichen Crash-Reporting-Dienst von uns aus.
-</p>
-
-<h2>Tracking</h2>
-<p>
-Das einzige Tracking, das in Block Trap stattfindet, ist die optionale
-Erfassung des Werbe-Identifiers durch Google AdMob, und nur wenn du über
-die App Tracking Transparency-Aufforderung zustimmst. Wir führen kein
-Tracking selbst durch und teilen keine Daten mit Datenmaklern. Wenn du
-Tracking ablehnst, ist das Spielen der App davon vollständig
-unbeeinflusst — du kannst weiterhin spielen, Ergebnisse teilen, über
-iCloud synchronisieren und Game Center genau wie zuvor verwenden.
-</p>
-
-<h2>Datenspeicherung und -löschung</h2>
-<p>
-Auf deinem Gerät gespeicherte Daten werden entfernt, wenn du die App
-löschst. Im iCloud Key-Value Store gespeicherte Daten bleiben, bis du
-sie aus den Einstellungen der App ("Statistiken zurücksetzen")
-zurücksetzt oder sie aus iCloud in den Geräteeinstellungen entfernst.
-Game Center-Daten werden von Apple gemäß Apples Datenschutzerklärung
-verwaltet. Werbebezogene Daten, die von Google AdMob gehalten werden,
-werden von Google gemäß Googles Datenschutzerklärung verwaltet. Wir
-speichern keine dieser Daten auf einem von uns kontrollierten Server,
-daher haben wir nichts auf unserer Seite zu löschen.
-</p>
-
-<h2>Drittanbieterdienste und SDKs</h2>
-<p>
-Block Trap verwendet die folgenden Drittanbieterkomponenten:
-</p>
-<ul>
-  <li>
-    <strong>Google Mobile Ads SDK (AdMob)</strong> — liefert optionale
-    belohnte Videowerbung.
-    <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">
-    Googles Datenschutzerklärung</a>.
-  </li>
-  <li>
-    <strong>Apple Game Center</strong> — Bestenlisten und Erfolge.
-    Betrieben von Apple gemäß Apples Datenschutzerklärung.
-  </li>
-  <li>
-    <strong>Apple iCloud Key-Value Store</strong> — geräteübergreifende
-    Synchronisation. Betrieben von Apple gemäß Apples Datenschutzerklärung.
-  </li>
-</ul>
-
-<h2>Datenschutz für Kinder</h2>
-<p>
-Block Trap ist für alle Altersgruppen geeignet und enthält keine Inhalte,
-die speziell auf Kinder unter 13 Jahren abzielen. Wir erfassen wissentlich
-keine personenbezogenen Daten von irgendjemandem, einschließlich Kindern.
-Die belohnte Werbefunktion ist Opt-in und ratenbegrenzt; von Google AdMob
-ausgelieferte Werbung unterliegt Googles Inhaltsrichtlinien.
-</p>
-
-<h2>Deine Auswahlmöglichkeiten</h2>
-<ul>
-  <li>Du kannst App Tracking Transparency ablehnen, um nur nicht-personalisierte Werbung zu erhalten</li>
-  <li>Du kannst die iCloud-Synchronisation in den Einstellungen der App oder in den iOS-Einstellungen deaktivieren</li>
-  <li>Du kannst dich in den iOS-Einstellungen aus Game Center abmelden, um keine Punktzahlen und Erfolge mehr zu übermitteln</li>
-  <li>Du kannst alle Geräte-Statistiken in den Einstellungen der App zurücksetzen</li>
-  <li>Du kannst die App löschen, um alle Geräte-Daten zu entfernen</li>
-</ul>
-
-<h2>Änderungen dieser Erklärung</h2>
-<p>
-Wenn sich diese Erklärung ändert, werden Updates auf dieser Seite mit
-einem neuen Gültigkeitsdatum veröffentlicht. Wesentliche Änderungen
-werden gegebenenfalls auch in der App reflektiert.
-</p>
-
-<h2>Kontakt</h2>
-<p>
-Fragen oder Bedenken zu dieser Erklärung können an
-<a href="mailto:umutcorut@gmail.com">umutcorut@gmail.com</a> gesendet werden.
-</p>
-
-<a class="top-link" href="#en">↑ Nach oben</a>
-
-</section>
-
-<!-- ============================================================ -->
-<!-- 日本語 -->
-<!-- ============================================================ -->
-<section id="ja" lang="ja">
-
-<h1>プライバシーポリシー — Block Trap: Drain Puzzle</h1>
-<div class="date">発効日:2026年5月2日</div>
-
-<h2>概要</h2>
-<p>
-Block Trap: Drain Puzzle(以下「Block Trap」「本アプリ」)はシングルプレイヤーの
-パズルゲームです。ゲームプレイのほとんどはあなたのデバイス上で行われ、データは
-デバイスから出ません。デバイスから出る唯一のデータは、3つのオプション機能を
-提供するために厳密に必要なものです:Game Centerのリーダーボードと達成項目、
-自分のApple間でのiCloud進捗同期、そしてドレインがなくなったときに視聴を選ぶ
-Google AdMobのリワード動画広告です。
-</p>
-<p>
-私たちはあなたの名前、メール、電話番号、位置情報を収集することはありません。
-サーバーはありません。アカウントシステムはありません。あなたのデータを
-売却しません。
-</p>
-
-<h2>収集しないデータ</h2>
-<ul>
-  <li>氏名、メールアドレス、電話番号、住所なし</li>
-  <li>位置情報なし(精密でも大まかでも)</li>
-  <li>連絡先、写真、マイク、カメラへのアクセスなし</li>
-  <li>閲覧履歴や検索履歴なし</li>
-  <li>健康、フィットネス、財務データなし</li>
-  <li>プレイにアカウント作成、サインイン、ログインは不要</li>
-</ul>
-
-<h2>デバイスに残るデータ</h2>
-<p>
-ゲーム状態 — ベストスコア、総プレイ回数、消去された総ピース数、パーフェクト
-ドレイン回数、エピックカスケード回数、達成項目進捗、デイリープレイ連続日数、
-サウンドとハプティック設定、色覚補助モード、モーション低減設定 — はAppleの
-標準UserDefaultsストレージを使用してデバイス上にローカルに保存されます。
-このデータは私たちには送信されません。アプリを削除すると、このデータも
-削除されます。
-</p>
-
-<h2>iCloud Key-Value Store同期(任意)</h2>
-<p>
-iCloudにサインインしており、デバイス設定でBlock TrapのiCloudが有効な場合、
-アプリはAppleのiCloud Key-Value Storeを使用して、ゲーム統計(ベストスコア、
-生涯合計、達成項目、デイリー連続、プレイ日のリスト)を自分のApple間で
-同期します。この通信はあなたのデバイスとAppleのサーバー間で直接行われます。
-私たちはこのデータにアクセスできず、私たちが管理するサーバーには保存しません。
-</p>
-<p>
-この同期はアプリの設定からいつでも、またはデバイス設定でBlock TrapのiCloudを
-オフにすることで無効にできます。
-</p>
-
-<h2>Game Center(任意)</h2>
-<p>
-Game Centerにサインインしている場合、アプリはAppleのGame Centerサービスを
-使用してスコアをリーダーボードに送信し、達成項目進捗を追跡します。アプリは
-これらの機能に必要な情報のみをAppleに送信します:ゲーム終了時の最終スコア、
-達成完了パーセント、アプリを開いた異なる日の数(「7日間プレイ」達成項目に
-使用)。この通信はあなたのデバイスとApple間で直接行われます。私たちはあなたの
-Apple IDやその他のGame Centerデータにアクセスできません。
-</p>
-<p>
-Game Centerはデバイス設定からいつでも無効にできます。
-</p>
-
-<h2>リワード動画広告(Google AdMob)</h2>
-<p>
-ドレインがなくなり、ゲームが他に終了するときに、アプリは追加のドレイン1回と
-引き換えに短い動画広告を視聴するオプションを提供することがあります。広告の
-視聴は常に任意です。オファーを拒否してゲームを終了することができます。
-アプリはこのオプションをゲームセッションごとに2つのリワード広告に制限します。
-</p>
-<p>
-これらの広告はサードパーティ広告ネットワークのGoogle AdMobによって配信
-されます。「広告を見る」ボタンをタップすると、アプリはGoogleに広告を要求
-します。広告を配信し測定するために、Google AdMobは以下を収集することが
-あります:
-</p>
-<ul>
-  <li>AppleのApp Tracking Transparency確認を通じて許可した場合のデバイスの広告識別子(IDFA)</li>
-  <li>地域の広告ルールを遵守するためにGoogleが使用する大まかなIPベースの地理情報</li>
-  <li>表示、視聴、クリックされた広告と視聴時間に関する情報</li>
-  <li>デバイスタイプ、OSバージョン、言語などの標準的なデバイス情報</li>
-</ul>
-<p>
-Googleはこの情報を広告、広告測定、不正防止の目的で使用することがあります。
-Googleによるこのデータの取り扱いはGoogle自身のプライバシーポリシーに準拠
-します:
-<a href="https://policies.google.com/privacy" target="_blank" rel="noopener">
-https://policies.google.com/privacy</a>。
-</p>
-<p>
-「広告を見る」を初めてタップしたとき、iOSはApp Tracking Transparency確認を
-表示し、アプリが他社のアプリやウェブサイトをまたいであなたを追跡することを
-許可するか尋ねます。「Appに追跡しないように要求」を選択すると、広告は
-引き続き利用可能ですが、パーソナライズされません — GoogleはIDFAをあなたの
-アプリ間プロファイルの作成に使用しません。この選択はiOSの設定 → プライバシーと
-セキュリティ → トラッキングからいつでも変更できます。
-</p>
-
-<h2>共有機能</h2>
-<p>
-ゲームが終了した後、システム共有メニューから結果の画像を共有することを選択
-できます。アプリはこの画像をデバイス上で生成し、選択した場所(メッセージ、
-メール、ソーシャルアプリなど)に配信するためにiOSに渡します。共有された画像
-にはスコア、日付、その単一のラウンドからの集計統計が含まれます。アプリは
-共有されたコンテンツを受信または追跡しません。どこに送るかはあなたが決めます。
-</p>
-
-<h2>クラッシュおよびパフォーマンス診断</h2>
-<p>
-Google AdMob SDKは、広告配信の信頼性を測定するために基本的なクラッシュ
-およびパフォーマンスデータを内部的に収集します。このデータはGoogleが診断の
-ために使用し、私たちはあなたのアイデンティティと結びつけません。私たち
-自身は追加のクラッシュレポートサービスを実行していません。
-</p>
-
-<h2>トラッキング</h2>
-<p>
-Block Trapで行われる唯一のトラッキングは、Google AdMobによる任意の広告識別子
-収集であり、App Tracking Transparency確認を通じて許可した場合のみです。
-私たちは自分でトラッキングを行わず、データブローカーとデータを共有しません。
-トラッキングを拒否しても、アプリのゲームプレイにはまったく影響しません — 
-以前と同じようにプレイ、結果共有、iCloud同期、Game Centerの使用を続けることが
-できます。
-</p>
-
-<h2>データ保持と削除</h2>
-<p>
-デバイスに保存されたデータはアプリを削除すると削除されます。iCloud Key-Value
-Storeに保存されたデータは、アプリの設定(「統計をリセット」)からリセットするか、
-デバイス設定からiCloudから削除するまで残ります。Game CenterデータはAppleが
-Appleのプライバシーポリシーの下で管理します。Google AdMobが保持する広告関連
-データはGoogleがGoogleのプライバシーポリシーの下で管理します。これらのデータを
-私たちが管理するサーバーに保存していないため、私たち側で削除するものはありません。
-</p>
-
-<h2>サードパーティサービスとSDK</h2>
-<p>
-Block Trapは以下のサードパーティコンポーネントを使用します:
-</p>
-<ul>
-  <li>
-    <strong>Google Mobile Ads SDK (AdMob)</strong> — オプションのリワード
-    動画広告を配信。
-    <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">
-    Googleのプライバシーポリシー</a>。
-  </li>
-  <li>
-    <strong>Apple Game Center</strong> — リーダーボードと達成項目。Appleが
-    Appleのプライバシーポリシーの下で運営。
-  </li>
-  <li>
-    <strong>Apple iCloud Key-Value Store</strong> — デバイス間同期。Appleが
-    Appleのプライバシーポリシーの下で運営。
-  </li>
-</ul>
-
-<h2>子どものプライバシー</h2>
-<p>
-Block Trapはすべての年齢に適しており、13歳未満の子どもを特に対象とした
-コンテンツは含まれていません。子どもを含む誰からも意図的に個人情報を収集
-しません。リワード広告機能はオプトインかつレート制限付きで、Google AdMobが
-配信する広告はGoogleのコンテンツポリシーに従います。
-</p>
-
-<h2>あなたの選択</h2>
-<ul>
-  <li>App Tracking Transparencyを拒否して、パーソナライズされていない広告のみを受信できます</li>
-  <li>アプリの設定またはiOS設定からiCloud同期を無効にできます</li>
-  <li>iOS設定からGame Centerからサインアウトして、スコアと達成項目の送信を停止できます</li>
-  <li>アプリの設定からすべてのデバイス上の統計をリセットできます</li>
-  <li>アプリを削除してすべてのデバイス上のデータを削除できます</li>
-</ul>
-
-<h2>このポリシーの変更</h2>
-<p>
-このポリシーが変更された場合、更新は新しい発効日とともにこのページに
-掲載されます。重要な変更は適切な場合にアプリにも反映されます。
-</p>
-
-<h2>連絡先</h2>
-<p>
-このポリシーに関する質問や懸念は
-<a href="mailto:umutcorut@gmail.com">umutcorut@gmail.com</a>
-までお送りください。
-</p>
-
-<a class="top-link" href="#en">↑ トップへ</a>
-
-</section>
-
-<!-- ============================================================ -->
-<!-- 简体中文 -->
-<!-- ============================================================ -->
-<section id="zh" lang="zh-Hans">
-
-<h1>隐私政策 — Block Trap: Drain Puzzle</h1>
-<div class="date">生效日期:2026年5月2日</div>
-
-<h2>摘要</h2>
-<p>
-Block Trap: Drain Puzzle(以下简称"Block Trap""本应用")是一款单人解谜游戏。
-大部分游戏玩法在你的设备上进行,数据不会离开设备。仅有的离开设备的数据是为
-提供三项可选功能所严格必需的:Game Center 排行榜和成就、在你自己的 Apple
-设备之间通过 iCloud 同步进度,以及当你用完排空次数时选择观看的 Google AdMob
-奖励视频广告。
-</p>
-<p>
-我们绝不收集你的姓名、电子邮件、电话号码或位置。我们没有服务器。我们没有
-账户系统。我们不出售你的数据。
-</p>
-
-<h2>我们不收集的数据</h2>
-<ul>
-  <li>没有姓名、电子邮件地址、电话号码或邮政地址</li>
-  <li>没有任何形式的位置数据,无论精确还是粗略</li>
-  <li>没有访问你的联系人、照片、麦克风或摄像头</li>
-  <li>没有浏览历史或搜索历史</li>
-  <li>没有健康、健身或财务数据</li>
-  <li>无需创建账户、注册或登录即可游戏</li>
-</ul>
-
-<h2>留在你设备上的数据</h2>
-<p>
-你的游戏状态 — 最高分、总游戏数、总消除方块数、完美排空次数、史诗连锁次数、
-成就进度、每日游玩连续天数、声音和触感设置、色盲模式、减弱动态效果设置 — 
-使用 Apple 的标准 UserDefaults 存储本地保存在你的设备上。这些数据不会传输
-给我们。如果你删除应用,这些数据也会随之删除。
-</p>
-
-<h2>iCloud Key-Value Store 同步(可选)</h2>
-<p>
-如果你已登录 iCloud,并且在设备设置中为 Block Trap 启用了 iCloud,应用会
-使用 Apple 的 iCloud Key-Value Store 在你自己的 Apple 设备之间同步游戏统计
-数据(最高分、终身合计、成就、每日连续、游玩日期列表)。此通信直接在你的
-设备和 Apple 服务器之间进行。我们无法访问这些数据,也不会将其存储在我们
-控制的任何服务器上。
-</p>
-<p>
-你可以随时从应用的设置中或通过在设备设置中关闭 Block Trap 的 iCloud 来禁用
-此同步。
-</p>
-
-<h2>Game Center(可选)</h2>
-<p>
-如果你已登录 Game Center,应用会使用 Apple 的 Game Center 服务将你的分数
-提交到排行榜并跟踪成就进度。应用仅向 Apple 发送这些功能所需的信息:游戏
-结束时的最终分数、成就完成百分比,以及你打开应用的不同天数(用于"游玩 7 天"
-成就)。此通信直接在你的设备和 Apple 之间进行。我们无法访问你的 Apple ID
-或其他 Game Center 数据。
-</p>
-<p>
-你可以随时在设备设置中禁用 Game Center。
-</p>
-
-<h2>奖励视频广告(Google AdMob)</h2>
-<p>
-当你用完排空次数,游戏本来会结束时,应用可能会提供一个观看简短视频广告以
-换取一次额外排空的选项。观看广告始终是可选的。你可以拒绝该选项并结束游戏。
-应用将此选项限制为每场游戏会话两个奖励广告。
-</p>
-<p>
-这些广告由第三方广告网络 Google AdMob 提供。当你点击"观看广告"按钮时,应用
-会向 Google 请求广告。为了投放和测量广告,Google AdMob 可能会收集:
-</p>
-<ul>
-  <li>如果你通过 Apple 的应用追踪透明度提示授予了权限,则收集设备的广告标识符(IDFA)</li>
-  <li>Google 用于遵守地区广告规则的基于 IP 的粗略地理信息</li>
-  <li>关于显示、观看或点击了哪些广告以及观看时长的信息</li>
-  <li>标准设备信息,如设备类型、操作系统版本和语言</li>
-</ul>
-<p>
-Google 可能将此信息用于广告、广告衡量和欺诈预防目的。Google 对这些数据的
-处理受 Google 自己的隐私政策约束:
-<a href="https://policies.google.com/privacy" target="_blank" rel="noopener">
-https://policies.google.com/privacy</a>。
-</p>
-<p>
-当你首次点击"观看广告"时,iOS 将显示应用追踪透明度提示,并询问你是否允许
-应用跨其他公司的应用和网站追踪你。如果你选择"要求 App 不要追踪",广告
-仍将可用,但将是非个性化的 — Google 不会使用 IDFA 创建你的跨应用画像。
-你可以随时在 iOS 设置 → 隐私与安全性 → 追踪中更改此选择。
-</p>
-
-<h2>分享功能</h2>
-<p>
-游戏结束后,你可以选择通过系统分享菜单分享结果的图片。应用在你的设备上生成
-此图片,并将其交给 iOS 以传送到你选择的位置(信息、邮件、社交应用等)。
-分享的图片包含你的分数、日期和该单局的汇总统计数据。应用不会接收或跟踪
-分享的内容。你决定它去哪里。
-</p>
-
-<h2>崩溃和性能诊断</h2>
-<p>
-Google AdMob SDK 内部收集基本的崩溃和性能数据,以衡量广告投放的可靠性。
-此数据由 Google 用于诊断,并未被我们与你的身份关联。我们不运行任何额外的
-崩溃报告服务。
-</p>
-
-<h2>追踪</h2>
-<p>
-Block Trap 中发生的唯一追踪是由 Google AdMob 执行的可选广告标识符收集,
-并且仅在你通过应用追踪透明度提示授予权限时进行。我们自己不进行追踪,也不
-与数据经纪商共享数据。如果你拒绝追踪,应用的游戏玩法完全不受影响 — 你可以
-继续游玩、分享结果、通过 iCloud 同步并使用 Game Center,完全和以前一样。
-</p>
-
-<h2>数据保留和删除</h2>
-<p>
-存储在你设备上的数据会在你删除应用时被移除。存储在 iCloud Key-Value Store
-中的数据会一直保留,直到你从应用的设置("重置统计")中重置它,或在设备
-设置中将其从 iCloud 中移除。Game Center 数据由 Apple 根据 Apple 的隐私
-政策管理。Google AdMob 持有的广告相关数据由 Google 根据 Google 的隐私
-政策管理。我们不在我们控制的任何服务器上存储这些数据,因此我们这边没有
-可删除的内容。
-</p>
-
-<h2>第三方服务和 SDK</h2>
-<p>
-Block Trap 使用以下第三方组件:
-</p>
-<ul>
-  <li>
-    <strong>Google Mobile Ads SDK (AdMob)</strong> — 提供可选的奖励视频
-    广告。
-    <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">
-    Google 的隐私政策</a>。
-  </li>
-  <li>
-    <strong>Apple Game Center</strong> — 排行榜和成就。由 Apple 根据 Apple
-    的隐私政策运营。
-  </li>
-  <li>
-    <strong>Apple iCloud Key-Value Store</strong> — 跨设备同步。由 Apple
-    根据 Apple 的隐私政策运营。
-  </li>
-</ul>
-
-<h2>儿童隐私</h2>
-<p>
-Block Trap 适合所有年龄段,不包含特别针对 13 岁以下儿童的内容。我们不会
-故意收集任何人(包括儿童)的个人信息。奖励广告功能是选择加入并有频率限制的;
-Google AdMob 投放的广告受 Google 的内容政策约束。
-</p>
-
-<h2>你的选择</h2>
-<ul>
-  <li>你可以拒绝应用追踪透明度,只接收非个性化广告</li>
-  <li>你可以在应用的设置或 iOS 设置中禁用 iCloud 同步</li>
-  <li>你可以在 iOS 设置中退出 Game Center,以停止提交分数和成就</li>
-  <li>你可以从应用的设置中重置所有设备上的统计数据</li>
-  <li>你可以删除应用以移除所有设备上的数据</li>
-</ul>
-
-<h2>本政策的变更</h2>
-<p>
-如果本政策发生变更,更新将在此页面上发布,并附上新的生效日期。重要变更也将
-在适当时反映在应用中。
-</p>
-
-<h2>联系方式</h2>
-<p>
-有关本政策的问题或疑虑可发送至
-<a href="mailto:umutcorut@gmail.com">umutcorut@gmail.com</a>。
-</p>
-
-<a class="top-link" href="#en">↑ 返回顶部</a>
-
-</section>
-
-</body>
-</html>
+<i id="en" hidden></i><i id="tr" hidden></i><i id="es" hidden></i><i id="de" hidden></i><i id="ja" hidden></i><i id="zh" hidden></i><div hidden id="titles"><span lang="en" data-l="en">Privacy policy · Block Trap</span><span lang="tr" data-l="tr">Gizlilik politikası · Block Trap</span><span lang="es" data-l="es">Política de privacidad · Block Trap</span><span lang="de" data-l="de">Datenschutz · Block Trap</span><span lang="ja" data-l="ja">プライバシーポリシー · Block Trap</span><span lang="zh" data-l="zh">隐私政策 · Block Trap</span></div>
+<a class="skip" href="#content"><span lang="en" data-l="en">Skip to content</span><span lang="tr" data-l="tr">İçeriğe geç</span><span lang="es" data-l="es">Ir al contenido</span><span lang="de" data-l="de">Zum Inhalt</span><span lang="ja" data-l="ja">本文へ</span><span lang="zh" data-l="zh">跳到正文</span></a><header><div class="bar wrap"><a class="docbrand" data-route href="./"><img src="data:image/webp;base64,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" width="40" height="40" alt="">Block Trap</a><nav><a href="../#games" data-route class="wide"><span lang="en" data-l="en">All games</span><span lang="tr" data-l="tr">Tüm oyunlar</span><span lang="es" data-l="es">Todos los juegos</span><span lang="de" data-l="de">Alle Spiele</span><span lang="ja" data-l="ja">すべてのゲーム</span><span lang="zh" data-l="zh">全部游戏</span></a><a href="support.html" data-route><span lang="en" data-l="en">Support</span><span lang="tr" data-l="tr">Destek</span><span lang="es" data-l="es">Ayuda</span><span lang="de" data-l="de">Support</span><span lang="ja" data-l="ja">サポート</span><span lang="zh" data-l="zh">支持</span></a><details class="lang"><summary><svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a10 10 0 1 0 .01 0M2 12h20M12 2a16 16 0 0 1 0 20 16 16 0 0 1 0-20"/></svg><span>EN</span><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><div class="options"><a href="#en" lang="en" hreflang="en" data-language="en" data-short="EN">English</a><a href="#tr" lang="tr" hreflang="tr" data-language="tr" data-short="TR">Türkçe</a><a href="#es" lang="es" hreflang="es" data-language="es" data-short="ES">Español</a><a href="#de" lang="de" hreflang="de" data-language="de" data-short="DE">Deutsch</a><a href="#ja" lang="ja" hreflang="ja" data-language="ja" data-short="日本語">日本語</a><a href="#zh" lang="zh" hreflang="zh" data-language="zh" data-short="中文">简体中文</a></div></details></nav></div></header>
+<main id="content" class="docs">
+<div class="breadcrumb"><a href="./" data-route>Block Trap</a> <svg width="19" height="19" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg> <span lang="en" data-l="en">Privacy</span><span lang="tr" data-l="tr">Gizlilik</span><span lang="es" data-l="es">Privacidad</span><span lang="de" data-l="de">Datenschutz</span><span lang="ja" data-l="ja">プライバシー</span><span lang="zh" data-l="zh">隐私</span></div><h1><span lang="en" data-l="en">Privacy policy</span><span lang="tr" data-l="tr">Gizlilik politikası</span><span lang="es" data-l="es">Política de privacidad</span><span lang="de" data-l="de">Datenschutz</span><span lang="ja" data-l="ja">プライバシーポリシー</span><span lang="zh" data-l="zh">隐私政策</span></h1><p class="note"><span lang="en" data-l="en">Updated December 14, 2026</span><span lang="tr" data-l="tr">14 Aralık 2026 tarihinde güncellendi</span><span lang="es" data-l="es">Actualizada el 14 de diciembre de 2026</span><span lang="de" data-l="de">Aktualisiert am 14. Dezember 2026</span><span lang="ja" data-l="ja">2026年12月14日更新</span><span lang="zh" data-l="zh">更新于 2026 年 12 月 14 日</span></p>
+<div class="panel"><p><span lang="en" data-l="en">This policy covers Block Trap by Umut Cörüt. You can play offline without creating a game account. Some features described here are part of the 1.0.4 preview. Services and settings may vary by version and region.</span><span lang="tr" data-l="tr">Bu politika Umut Cörüt’ün geliştirdiği Block Trap’i kapsar. Oyun hesabı oluşturmadan çevrimdışı oynayabilirsin. Buradaki bazı özellikler 1.0.4 önizlemesine aittir. Hizmetler ve ayarlar sürüme ve bölgeye göre değişebilir.</span><span lang="es" data-l="es">Esta política cubre Block Trap, de Umut Cörüt. Puedes jugar sin conexión y sin crear una cuenta. Algunas funciones son del avance de la versión 1.0.4. Los servicios y ajustes pueden variar según la versión y la región.</span><span lang="de" data-l="de">Diese Erklärung gilt für Block Trap von Umut Cörüt. Du kannst offline ohne Spielkonto spielen. Einige Funktionen sind Teil der Vorschau auf 1.0.4. Dienste und Einstellungen können je nach Version und Region variieren.</span><span lang="ja" data-l="ja">Umut Cörüt が開発した Block Trap が対象です。ゲームアカウントなしでオフラインでも遊べます。一部の機能は1.0.4のプレビューです。サービスや設定はバージョンや地域によって異なります。</span><span lang="zh" data-l="zh">本政策适用于 Umut Cörüt 开发的 Block Trap。无需注册游戏账户即可离线游玩。部分功能属于 1.0.4 预览版。服务和设置可能因版本和地区而异。</span></p></div>
+<section data-l="en" lang="en"><h2>Your game and purchases</h2><p>Block Trap saves your board, settings and stats on this device. Apple processes payments. To avoid duplicate credits, the app stores the purchased drain balance and transaction identifiers locally. Deleting the app may remove saved games and unused drains. Your nickname, medals and pilot look are saved locally. Your nickname is not shared with Game Center.</p>
+<h2>Optional rewarded ads</h2><p>After the tutorial and on later launches, Google’s consent service checks which privacy choices apply. If eligible, the app may ask for iOS tracking permission and preload a Google AdMob ad before you tap to watch. Tracking permission and viewing an ad are optional. You can change tracking permission in iOS Settings and, where available, ad privacy options in the game settings.</p>
+<h2>Data used by Google</h2><p>Google’s consent and ad services may process IP-based approximate location, device identifiers, ad views, interactions and diagnostics for consent, ad delivery, measurement and fraud prevention. The advertising identifier is available only with iOS tracking permission. Google’s policy explains how Google handles this information.</p>
+<h2>iCloud, Game Center and sharing</h2><p>When iCloud sync is on, selected statistics and your best score sync through Apple. Turn sync off in the game settings to stop future syncing. If signed in, Game Center receives scores and achievements. Manage Game Center in iOS Settings. Sharing a result sends the image only to the destination you choose.</p>
+<h2>Retention and controls</h2><p>Local records remain until replaced or removed. Resetting stats clears local counters but leaves the saved game, purchased drains and Apple records intact. Earlier values may return from iCloud. Deleting the app removes its local data. Manage cloud and Game Center records through Apple. Contact us with privacy questions.</p></section><section data-l="tr" lang="tr"><h2>Oyunun ve satın almaların</h2><p>Block Trap oyun tahtanı, ayarlarını ve istatistiklerini bu cihazda saklar. Ödemeyi Apple işler. Aynı hakkın iki kez verilmemesi için satın alınan hakların bakiyesi ve işlem kimlikleri cihazda tutulur. Uygulamayı silmek kayıtlı oyunun ve kullanılmamış hakların kaybına yol açabilir. Takma adın, madalyaların ve pilot görünümün cihazında saklanır. Takma adın Game Center ile paylaşılmaz.</p>
+<h2>İsteğe bağlı ödüllü reklamlar</h2><p>Eğitimden sonra ve sonraki açılışlarda Google’ın izin hizmeti hangi gizlilik seçeneklerinin geçerli olduğunu denetler. Uygun olduğunda oyun iOS takip iznini isteyebilir ve sen izlemeye dokunmadan önce Google AdMob reklamını yükleyebilir. Takip izni vermek ve reklam izlemek isteğe bağlıdır. Takip iznini iOS Ayarları’ndan, sunulduğu bölgelerde reklam tercihlerini oyun ayarlarından değiştirebilirsin.</p>
+<h2>Google’ın işlediği veriler</h2><p>Google’ın izin ve reklam hizmetleri izin yönetimi, reklam sunumu, ölçüm ve sahteciliği önleme için IP adresinden tahmini konumu, cihaz tanımlayıcılarını, reklam gösterimlerini, etkileşimleri ve tanılama verilerini işleyebilir. Reklam kimliğine yalnızca iOS takip izniyle erişilebilir. Ayrıntılar Google’ın gizlilik politikasında yer alır.</p>
+<h2>iCloud, Game Center ve paylaşım</h2><p>iCloud eşitlemesi açıksa rekorun ve bazı istatistiklerin Apple üzerinden eşitlenir. Yeni eşitlemeleri durdurmak için oyun ayarlarından bu seçeneği kapat. Giriş yaptıysan puanlar ve başarımlar Game Center’a iletilir. Game Center’ı iOS Ayarları’ndan yönetebilirsin. Sonuç görseli yalnızca paylaşırken seçtiğin hedefe gönderilir.</p>
+<h2>Saklama ve silme</h2><p>Yerel kayıtlar değiştirilene veya silinene kadar saklanır. İstatistikleri sıfırlamak yerel sayaçları temizler. Kayıtlı oyun, ücretli haklar ve Apple’daki kayıtlar korunur. iCloud önceki değerleri geri getirebilir. Uygulamayı silmek yerel verileri kaldırır. Bulut ve Game Center kayıtlarını Apple üzerinden yönetebilirsin. Gizlilik soruların için bize ulaşabilirsin.</p></section><section data-l="es" lang="es"><h2>Tu partida y tus compras</h2><p>Block Trap guarda el tablero, los ajustes y las estadísticas en este dispositivo. Apple procesa los pagos. El saldo de vaciados comprados y los identificadores de transacción se guardan localmente para evitar duplicados. Si eliminas la app, puedes perder la partida y los vaciados sin usar. Tu apodo, medallas y estilo de piloto se guardan en el dispositivo. Tu apodo no se comparte con Game Center.</p>
+<h2>Anuncios opcionales con recompensa</h2><p>Tras el tutorial y en aperturas posteriores, el servicio de consentimiento de Google comprueba las opciones aplicables. Cuando corresponda, se puede solicitar permiso de rastreo de iOS y precargar un anuncio de Google AdMob antes de que pulses para verlo. El rastreo y ver anuncios son opcionales. Puedes cambiar el permiso en Ajustes de iOS y, si están disponibles, las opciones de anuncios en los ajustes del juego.</p>
+<h2>Datos que utiliza Google</h2><p>Para gestionar el consentimiento, mostrar y medir anuncios y prevenir el fraude, Google puede tratar la ubicación aproximada según la IP, identificadores del dispositivo, visualizaciones, interacciones y diagnósticos. El identificador publicitario solo está disponible con permiso de rastreo de iOS. Consulta la política de Google para más información.</p>
+<h2>iCloud, Game Center y compartir</h2><p>Si activas iCloud, Apple sincroniza tu récord y algunas estadísticas. Puedes desactivar la sincronización en los ajustes del juego. Si inicias sesión, Game Center recibe puntuaciones y logros. Se gestiona en Ajustes de iOS. Solo se comparte la imagen del resultado con el destino que elijas.</p>
+<h2>Conservación y control</h2><p>Los datos locales permanecen hasta que se sustituyan o eliminen. Restablecer estadísticas borra los contadores locales y conserva la partida, los vaciados comprados y los registros de Apple. iCloud podría recuperar valores anteriores. Al eliminar la app se borran los datos locales. Gestiona iCloud y Game Center a través de Apple. Puedes contactarnos sobre privacidad.</p></section><section data-l="de" lang="de"><h2>Spielstand und Käufe</h2><p>Block Trap speichert Spielstand, Einstellungen und Statistiken auf diesem Gerät. Apple verarbeitet Zahlungen. Damit Käufe nicht doppelt gutgeschrieben werden, speichert die App Transaktionskennungen und gekaufte Drains lokal. Beim Löschen der App können Spielstand und ungenutzte Drains verloren gehen. Dein Spitzname, deine Medaillen und dein Pilotenlook werden lokal gespeichert. Dein Spitzname wird nicht an Game Center übermittelt.</p>
+<h2>Freiwillige Prämienanzeigen</h2><p>Nach der Einführung und bei weiteren Starts prüft Googles Einwilligungsdienst, welche Optionen gelten. Die App kann um iOS-Tracking-Erlaubnis bitten und eine Google-AdMob-Anzeige vor dem Antippen laden, sofern zulässig. Tracking und das Ansehen sind freiwillig. Ändere Tracking in den iOS-Einstellungen und, sofern verfügbar, die Werbeoptionen in den Spieleinstellungen.</p>
+<h2>Datenverarbeitung durch Google</h2><p>Für Einwilligungen, Werbung, Messung und Betrugsschutz können Googles Dienste den ungefähren Standort anhand der IP-Adresse, Gerätekennungen, Anzeigenaufrufe, Interaktionen und Diagnosedaten verarbeiten. Die Werbe-ID ist nur mit iOS-Tracking-Erlaubnis verfügbar. Einzelheiten stehen in Googles Datenschutzerklärung.</p>
+<h2>iCloud, Game Center und Teilen</h2><p>Bei aktiver iCloud-Synchronisierung werden Rekord und ausgewählte Statistiken über Apple abgeglichen. Du kannst die Synchronisierung in den Spieleinstellungen ausschalten. Bei Anmeldung erhält Game Center Punkte und Erfolge. Verwalte es in den iOS-Einstellungen. Das Ergebnisbild geht nur an das von dir gewählte Ziel.</p>
+<h2>Speicherung und Kontrolle</h2><p>Lokale Daten bleiben, bis sie ersetzt oder gelöscht werden. Beim Zurücksetzen der Statistik bleiben Spielstand, gekaufte Drains und Apple-Daten erhalten. iCloud kann frühere Werte wiederherstellen. Beim Löschen der App werden lokale Daten entfernt. Verwalte iCloud und Game Center über Apple. Bei Datenschutzfragen kannst du uns kontaktieren.</p></section><section data-l="ja" lang="ja"><h2>ゲームと購入</h2><p>盤面、設定、統計は端末に保存されます。決済はAppleが処理します。二重付与を防ぐため、購入した排出回数の残高と取引IDを端末に記録します。アプリを削除すると、セーブデータや未使用分が失われる場合があります。 ニックネーム、メダル、パイロットのスタイルは端末に保存されます。ニックネームはGame Centerに送信されません。</p>
+<h2>任意のリワード広告</h2><p>チュートリアルの後と次回以降の起動時に、Googleの同意サービスが適用される設定を確認します。条件を満たす場合、iOSのトラッキング許可を求め、視聴ボタンを押す前にGoogle AdMob広告を読み込むことがあります。許可と広告視聴は任意です。トラッキングはiOSの設定で、対象地域の広告設定はゲーム内で変更できます。</p>
+<h2>Googleが使用するデータ</h2><p>Googleは同意管理、広告配信、測定、不正防止のため、IPアドレスに基づくおおよその位置情報、端末識別子、広告の閲覧や操作、診断データを処理する場合があります。広告識別子の利用にはiOSのトラッキング許可が必要です。詳しくはGoogleのポリシーをご覧ください。</p>
+<h2>iCloud、Game Centerと共有</h2><p>iCloud同期が有効な場合、最高得点と一部の統計がApple経由で同期されます。ゲームの設定で同期を停止できます。サインイン中はスコアと達成項目をGame Centerに送信します。管理はiOSの設定から行えます。結果画像は選択した共有先にのみ送信されます。</p>
+<h2>保存と管理</h2><p>端末のデータは上書きまたは削除するまで保存されます。統計をリセットしてもセーブデータ、購入分、Appleの記録は残ります。iCloudから以前の値が戻る場合があります。アプリを削除すると端末のデータが消去されます。クラウドとGame CenterはAppleで管理できます。ご質問はお問い合わせください。</p></section><section data-l="zh" lang="zh"><h2>游戏与购买</h2><p>Block Trap 在此设备上保存棋盘、设置和统计数据。付款由 Apple 处理。为避免重复发放，应用会在本地保存已购清空次数余额和交易标识符。删除应用可能导致存档和未使用的次数丢失。 昵称、奖牌和飞行员造型保存在本机。昵称不会分享给 Game Center。</p>
+<h2>自选激励广告</h2><p>教程结束后及后续启动时，Google 同意服务会检查适用的隐私选项。符合条件时，应用可能请求 iOS 跟踪权限，并在你点按观看之前预加载 Google AdMob 广告。跟踪授权和观看广告均为自愿。你可在 iOS 设置中更改跟踪权限，并在适用地区通过游戏设置更改广告隐私选项。</p>
+<h2>Google 使用的数据</h2><p>Google 的同意和广告服务可能出于管理同意、广告投放、衡量效果和防范欺诈的目的处理基于 IP 的大致位置、设备标识符、广告展示、互动和诊断数据。仅在获得 iOS 跟踪许可后才可访问广告标识符。详情请参阅 Google 隐私政策。</p>
+<h2>iCloud、Game Center 与分享</h2><p>开启 iCloud 同步后，Apple 会同步最高分和部分统计数据。你可在游戏设置中关闭同步。登录 Game Center 后，会向其发送分数和成就。你可在 iOS 设置中管理 Game Center。分享成绩时，图片只会发送至你选择的目标。</p>
+<h2>保留与控制</h2><p>本地记录会保留至被替换或删除。重置统计数据会清除本地计数，但会保留存档、已购买的清空次数和 Apple 记录。iCloud 可能恢复之前的数值。删除应用会移除本地数据。请通过 Apple 管理云端和 Game Center 记录。如有隐私问题，请联系我们。</p></section>
+<h2><span lang="en" data-l="en">Families</span><span lang="tr" data-l="tr">Aileler</span><span lang="es" data-l="es">Familias</span><span lang="de" data-l="de">Familien</span><span lang="ja" data-l="ja">ご家族へ</span><span lang="zh" data-l="zh">家庭与儿童</span></h2><p><span lang="en" data-l="en">Block Trap is a general audience game. I do not knowingly collect children’s personal information. If you believe a child has sent personal information, please contact me.</span><span lang="tr" data-l="tr">Block Trap genel kitleye yönelik bir oyundur. Çocukların kişisel bilgilerini bilerek toplamıyorum. Bir çocuğun kişisel bilgi gönderdiğini düşünüyorsan lütfen bana ulaş.</span><span lang="es" data-l="es">Block Trap es para el público general. No recopilo a sabiendas datos de menores. Si crees que un menor ha enviado datos personales, escríbeme.</span><span lang="de" data-l="de">Block Trap ist für ein allgemeines Publikum gedacht. Ich erhebe wissentlich keine personenbezogenen Daten von Kindern. Melde dich, falls ein Kind solche Angaben gesendet haben könnte.</span><span lang="ja" data-l="ja">Block Trap は一般向けのゲームです。子どもの個人情報を意図的に収集しません。お子様が個人情報を送信したと思われる場合はご連絡ください。</span><span lang="zh" data-l="zh">Block Trap 面向普通大众。我不会刻意收集儿童的个人信息。如果你认为儿童发送了个人信息，请联系我。</span></p>
+<h2><span lang="en" data-l="en">Support email and this website</span><span lang="tr" data-l="tr">Destek e-postası ve bu site</span><span lang="es" data-l="es">Correo de ayuda y sitio web</span><span lang="de" data-l="de">Support per E-Mail und diese Website</span><span lang="ja" data-l="ja">サポートメールとウェブサイト</span><span lang="zh" data-l="zh">支持邮件与本网站</span></h2><p><span lang="en" data-l="en">If you contact me, I receive your email address and the information you send to help resolve your request. You can ask about access or deletion at the address below. This site uses GitHub Pages, which logs IP addresses for security. No analytics or ads have been added to these pages.</span><span lang="tr" data-l="tr">Bana yazdığında talebini yanıtlamak için e-posta adresini ve ilettiğin bilgileri alırım. Erişim veya silme taleplerini aşağıdaki adrese iletebilirsin. Siteyi barındıran GitHub Pages, güvenlik amacıyla IP adreslerini kaydeder. Bu sayfalara analiz aracı veya reklam eklenmedi.</span><span lang="es" data-l="es">Si me escribes, recibo tu correo y la información que envías para atender tu solicitud. Puedes pedir acceso o eliminación en la dirección indicada. GitHub Pages registra direcciones IP por seguridad. Estas páginas no incluyen analítica ni anuncios.</span><span lang="de" data-l="de">Wenn du mir schreibst, erhalte ich deine E-Mail-Adresse und deine Angaben zur Bearbeitung der Anfrage. Für Auskunft oder Löschung nutze die Adresse unten. GitHub Pages protokolliert IP-Adressen zur Sicherheit. Diese Seiten enthalten keine Analyse- oder Werbetools.</span><span lang="ja" data-l="ja">お問い合わせへの対応のため、メールアドレスと送信内容を受け取ります。開示や削除のご相談は下記の宛先までお願いします。GitHub Pages は安全のために IP アドレスを記録します。このサイトには解析ツールや広告を設置していません。</span><span lang="zh" data-l="zh">来信时，我会收到你的邮箱地址和所提供的内容，以便答复。你可通过下方邮箱咨询访问或删除事宜。托管本网站的 GitHub Pages 会出于安全目的记录 IP 地址。本网站未添加分析工具或广告。</span></p>
+<div class="smalllinks"><a href="https://policies.google.com/privacy">Google <svg width="19" height="19" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="https://www.apple.com/legal/privacy/">Apple <svg width="19" height="19" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub <svg width="19" height="19" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+<h2><span lang="en" data-l="en">Contact</span><span lang="tr" data-l="tr">İletişim</span><span lang="es" data-l="es">Contacto</span><span lang="de" data-l="de">Kontakt</span><span lang="ja" data-l="ja">お問い合わせ</span><span lang="zh" data-l="zh">联系</span></h2><a href="mailto:umutcorut@gmail.com?subject=Block%20Trap%20Privacy" class="mail">umutcorut@gmail.com<svg width="19" height="19" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+</main>
+<footer class="footer wrap"><span>© 2026 Umut Cörüt</span><div class="smalllinks"><a href="../" data-route><span lang="en" data-l="en">All games</span><span lang="tr" data-l="tr">Tüm oyunlar</span><span lang="es" data-l="es">Todos los juegos</span><span lang="de" data-l="de">Alle Spiele</span><span lang="ja" data-l="ja">すべてのゲーム</span><span lang="zh" data-l="zh">全部游戏</span></a><a href="support.html" data-route><span lang="en" data-l="en">Support</span><span lang="tr" data-l="tr">Destek</span><span lang="es" data-l="es">Ayuda</span><span lang="de" data-l="de">Support</span><span lang="ja" data-l="ja">サポート</span><span lang="zh" data-l="zh">支持</span></a><a href="/app-ads.txt">app-ads.txt</a></div></footer>
+<script>
+// The language lives in the URL. No tracking, cookies or persistent storage.
+(() => {
+  const root = document.documentElement;
+  const $ = selector => document.querySelector(selector);
+  const all = selector => Array.from(document.querySelectorAll(selector));
+  const params = new URL(location.href);
+  const menu = $('.lang');
+  const languages = all('[data-language]');
+  const normalize = code => {
+    const short = (code || '').toLowerCase().split('-')[0];
+    return languages.some(a => a.dataset.language === short) ? short : '';
+  };
+  const preferred = () => normalize(params.searchParams.get('lang')) ||
+    [...(navigator.languages || [navigator.language])].map(normalize).find(Boolean) || 'en';
+  const cards = all('.game');
+  const panels = all('[data-id]');
+  let active = 0;
+
+  function language(code) {
+    root.lang = code;
+    for (const a of languages) {
+      const selected = a.dataset.language === code;
+      if (selected) {
+        a.setAttribute('aria-current','true');
+        $('.lang summary span').textContent = a.dataset.short;
+        $('.lang summary').ariaLabel = a.textContent;
+      } else a.removeAttribute('aria-current');
+    }
+    document.title = $('#titles [data-l="'+code+'"]').textContent;
+    all('[data-route]').forEach(a => {
+      const u = new URL(a.href);
+      u.searchParams.set('lang',code);
+      a.href = u.href;
+    });
+    all('button[data-en]').forEach(button => button.setAttribute('aria-label',button.dataset[code]));
+  }
+  function select(index,write) {
+    if (!cards.length) return;
+    active = (index + cards.length) % cards.length;
+    const id = panels[active].dataset.id;
+    document.body.dataset.game = id;
+    panels.forEach((panel,i) => panel.hidden = i !== active);
+    cards.forEach((a,i) => {
+      if (i === active) a.setAttribute('aria-current','true');
+      else a.removeAttribute('aria-current');
+    });
+    $('.count strong').textContent = '0' + (active+1);
+    if (write) {
+      const u = new URL(location.href);
+      u.hash = id;
+      history.replaceState(null,'',u);
+      const stage = $('#stage');
+      if(stage.getBoundingClientRect().top < -40)
+        stage.scrollIntoView({block:'start',behavior: matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});
+    }
+  }
+  function sync() {
+    const hash = location.hash.slice(1);
+    const code = normalize(hash) || normalize(new URL(location.href).searchParams.get('lang')) || preferred();
+    language(code);
+    const i = panels.findIndex(panel => panel.dataset.id === hash);
+    select(i < 0 ? active : i,false);
+  }
+  languages.forEach(a => a.addEventListener('click',event => {
+    event.preventDefault();
+    const u = new URL(location.href);
+    if (normalize(u.hash.slice(1))) u.hash='';
+    u.searchParams.set('lang',a.dataset.language);
+    history.replaceState(null,'',u);
+    language(a.dataset.language);
+    menu.open = false;
+    menu.querySelector('summary').focus({preventScroll:true});
+  }));
+  document.addEventListener('click',event => {if (!menu.contains(event.target)) menu.open=false});
+  document.addEventListener('keydown',event => {
+    if(event.key === 'Escape' && menu.open) {menu.open=false; menu.querySelector('summary').focus()}
+  });
+  menu.addEventListener('focusout',event => {
+    if (event.relatedTarget && !menu.contains(event.relatedTarget)) menu.open=false;
+  });
+  cards.forEach((a,i) => {
+    a.addEventListener('click',event => {
+      if(event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      select(i,true);
+    });
+    a.addEventListener('keydown',event => {
+      if(!['ArrowLeft','ArrowRight','Home','End'].includes(event.key)) return;
+      event.preventDefault();
+      const idx = event.key==='Home'?0:event.key==='End'?cards.length-1:i+(event.key==='ArrowLeft'?-1:1);
+      select(idx,true);
+      cards[active].focus({preventScroll:true});
+    });
+  });
+  all('[data-step]').forEach(b => b.addEventListener('click',() => select(active + Number(b.dataset.step),true)));
+  window.addEventListener('hashchange',sync);
+  window.addEventListener('popstate',sync);
+  sync();
+  root.classList.add('js');
+})();
+
+</script>
+</body></html>
+<!-- uc-studio-20261214-policy -->
